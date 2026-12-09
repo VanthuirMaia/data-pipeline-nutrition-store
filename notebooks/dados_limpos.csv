@@ -1,0 +1,943 @@
+ID_Venda,Cliente,Produto,Marca,Preco,Quantidade,Data_Venda,Pagamento,Loja
+1,Rodrigo,creatina,integralmedica,24686.0,2.0,2025-03-10 18:14:51.944741,Não informado,Loja 2
+2,Mariana,pre-treino,atlhetica nutrition,15611.0,2.0,2024-10-09 18:14:51.944767,Não informado,Loja 2
+3,Rafael,bcaa,midway,15816.0,2.0,32/13/2023,Cartao,Filial A
+4,Bruna,omega 3,optimum nutrition,6497.0,2.0,2024-11-20 18:14:51.944787,Cartão,Loja 1
+5,Juliana,hipercalorico,integralmedica,9849.0,2.0,2024-12-01 18:14:51.944813,Pix,Loja 1
+6,João,glutamina,midway,18445.0,2.0,2025-07-31 18:14:51.944841,Não informado,Loja 1
+7,Juliana,barra proteica,black skull,8074.0,3.0,2025-05-13 18:14:51.944851,Cartão,Não informado
+8,Rodrigo,glutamina,midway,14746.0,1.0,2024-11-25 18:14:51.944865,Pix,Loja 2
+9,Rodrigo,multivitaminico,universal,21846.0,3.0,2025-02-27 18:14:51.944876,Pix,Filial A
+10,Carlos,whey protein,probiotica,10315.0,2.0,2024-12-16 18:14:51.944885,Não informado,Não informado
+11,Lucas,omega 3,growth supplements,24081.0,2.0,2025-03-29 18:14:51.944893,Não informado,Não informado
+12,Rodrigo,hipercalorico,optimum nutrition,23804.0,2.0,2024-10-22 18:14:51.944901,Dinheiro,Loja 2
+13,Ana,albumina,growth supplements,21367.0,2.0,2025-05-11 18:14:51.944909,Cartão,Filial A
+14,Diego,glutamina,bodyaction,13026.0,2.0,2025-08-15 18:14:51.944916,Não informado,Loja 2
+15,Rafael,glutamina,universal,12654.0,3.0,2025-04-10 18:14:51.944924,Pix,Loja 2
+16,Mariana,albumina,black skull,20135.0,1.0,2025-06-20 18:14:51.944933,Não informado,Não informado
+17,Rodrigo,glutamina,atlhetica nutrition,24121.0,3.0,2024-11-19 18:14:51.944940,Cartão,Filial A
+18,João,multivitaminico,integralmedica,21665.0,2.0,2025-02-16 18:14:51.944947,Dinheiro,Loja 2
+20,Paulo,albumina,atlhetica nutrition,15807.0,3.0,2024-10-05 18:14:51.944962,Não informado,Loja 2
+21,Carlos,omega 3,max titanium,19351.0,2.0,2025-02-03 18:14:51.944970,Cartão,Não informado
+22,Lucas,multivitaminico,integralmedica,22917.0,1.0,2024-10-15 18:14:51.944978,Pix,Filial A
+23,Camila,whey protein,integralmedica,15768.0,2.0,2025-07-18 18:14:51.944987,Não informado,Filial A
+24,Rodrigo,whey protein,atlhetica nutrition,6273.0,2.0,2025-05-25 18:14:51.944994,Dinheiro,Loja 2
+25,Ana,multivitaminico,max titanium,12749.0,2.0,2025-04-07 18:14:51.945001,Pix,Filial A
+26,Mariana,hipercalorico,integralmedica,17945.0,1.0,2025-01-04 18:14:51.945008,Não informado,Loja 1
+27,Fernanda,whey protein,growth supplements,12695.0,3.0,2025-08-25 18:14:51.945016,Dinheiro,Não informado
+28,Mariana,omega 3,integralmedica,19127.0,2.0,32/13/2023,Cartão,Loja 1
+29,Juliana,glutamina,integralmedica,8863.0,3.0,2025-02-09 18:14:51.945031,Não informado,Não informado
+30,Juliana,multivitaminico,max titanium,21352.0,3.0,2025-08-30 18:14:51.945038,Cartao,Loja 1
+31,Rodrigo,omega 3,bodyaction,20138.0,2.0,2025-02-12 18:14:51.945045,Pix,Não informado
+32,Bruna,hipercalorico,optimum nutrition,11118.0,1.0,2025-01-02 18:14:51.945053,Dinheiro,Loja 1
+33,Patrícia,barra proteica,integralmedica,5944.0,1.0,2024-10-14 18:14:51.945061,Não informado,Loja 2
+34,Fernanda,albumina,probiotica,19248.0,2.0,2024-12-11 18:14:51.945069,Cartão,Loja 1
+35,Camila,hipercalorico,black skull,21626.0,2.0,2025-03-23 18:14:51.945076,Cartao,Loja 1
+36,Mariana,bcaa,black skull,22275.0,3.0,2025-03-04 18:14:51.945084,Cartao,Não informado
+38,Camila,multivitaminico,integralmedica,23612.0,3.0,2024-12-12 18:14:51.945098,Cartão,Não informado
+39,Rodrigo,pre-treino,optimum nutrition,14576.0,2.0,2025-03-15 18:14:51.945105,Cartão,Loja 2
+40,Bruna,barra proteica,optimum nutrition,20336.0,3.0,2025-09-07 18:14:51.945112,Dinheiro,Filial A
+41,Rodrigo,glutamina,probiotica,23936.0,2.0,2025-04-11 18:14:51.945119,Cartao,Loja 1
+42,Rodrigo,multivitaminico,bodyaction,11351.0,2.0,2025-01-07 18:14:51.945126,Não informado,Loja 2
+44,Ana,multivitaminico,black skull,9753.0,2.0,2025-01-27 18:14:51.945145,Dinheiro,Não informado
+45,Fernanda,albumina,integralmedica,8206.0,3.0,32/13/2023,Cartao,Loja 2
+46,Bruna,bcaa,universal,13878.0,3.0,2024-10-24 18:14:51.945182,Não informado,Loja 2
+47,João,pre-treino,midway,20842.0,2.0,2025-07-19 18:14:51.945190,Não informado,Não informado
+48,Patrícia,barra proteica,atlhetica nutrition,1535.0,2.0,2025-03-16 18:14:51.945198,Dinheiro,Filial A
+49,Paulo,barra proteica,midway,14372.0,2.0,2025-04-21 18:14:51.945205,Não informado,Loja 1
+50,Gabriela,creatina,growth supplements,6799.0,2.0,2025-06-12 18:14:51.945212,Cartão,Filial A
+51,Lucas,albumina,optimum nutrition,21047.0,2.0,2025-03-01 18:14:51.945219,Não informado,Não informado
+52,Mariana,omega 3,black skull,18277.0,1.0,2025-07-22 18:14:51.945226,Cartao,Não informado
+53,Diego,bcaa,atlhetica nutrition,2288.0,3.0,2025-04-09 18:14:51.945234,Pix,Loja 1
+54,Mariana,bcaa,integralmedica,8943.0,1.0,2025-04-01 18:14:51.945241,Cartao,Loja 1
+55,Lucas,barra proteica,black skull,23319.0,1.0,2024-11-01 18:14:51.945248,Pix,Filial A
+56,Diego,hipercalorico,optimum nutrition,22441.0,2.0,32/13/2023,Cartao,Loja 2
+57,Camila,multivitaminico,black skull,22073.0,3.0,2025-07-24 18:14:51.945262,Pix,Loja 2
+58,Diego,glutamina,max titanium,22916.0,1.0,2025-05-28 18:14:51.945270,Pix,Loja 1
+60,Ana,bcaa,max titanium,13659.0,1.0,2025-03-15 18:14:51.945289,Não informado,Loja 2
+61,Diego,pre-treino,integralmedica,22218.0,1.0,2025-07-01 18:14:51.945300,Pix,Loja 2
+62,Camila,omega 3,max titanium,11428.0,3.0,2024-11-26 18:14:51.945312,Pix,Loja 2
+63,Bruna,glutamina,bodyaction,10629.0,2.0,2025-01-20 18:14:51.945324,Cartão,Não informado
+64,Carlos,multivitaminico,max titanium,18962.0,3.0,2025-04-19 18:14:51.945336,Cartao,Filial A
+65,Diego,glutamina,probiotica,13195.0,2.0,2025-02-04 18:14:51.945344,Cartao,Não informado
+66,Mariana,bcaa,growth supplements,22405.0,2.0,2024-10-26 18:14:51.945352,Dinheiro,Loja 2
+68,Bruna,bcaa,atlhetica nutrition,14534.0,2.0,2025-06-11 18:14:51.945367,Cartão,Filial A
+69,Gabriela,bcaa,midway,10638.0,2.0,2025-03-24 18:14:51.945374,Cartao,Loja 1
+70,Ana,multivitaminico,atlhetica nutrition,17677.0,3.0,2024-12-19 18:14:51.945381,Pix,Loja 2
+71,Camila,bcaa,midway,974.0,2.0,2025-09-20 18:14:51.945388,Cartão,Não informado
+72,Juliana,bcaa,optimum nutrition,19557.0,2.0,2025-05-11 18:14:51.945395,Pix,Loja 1
+74,Patrícia,whey protein,bodyaction,21372.0,2.0,32/13/2023,Cartao,Loja 1
+75,Rafael,multivitaminico,optimum nutrition,20169.0,3.0,2025-06-20 18:14:51.945417,Cartao,Filial A
+76,Mariana,barra proteica,max titanium,7835.0,1.0,2024-11-12 18:14:51.945425,Pix,Não informado
+77,Mariana,albumina,black skull,15234.0,2.0,2025-08-28 18:14:51.945432,Dinheiro,Loja 2
+78,Carlos,omega 3,max titanium,13253.0,1.0,2025-01-04 18:14:51.945439,Cartao,Loja 2
+79,Fernanda,creatina,max titanium,613.0,2.0,2024-11-04 18:14:51.945446,Dinheiro,Não informado
+80,Ana,whey protein,integralmedica,12751.0,3.0,32/13/2023,Cartao,Loja 1
+81,Ana,pre-treino,midway,22633.0,2.0,2025-06-13 18:14:51.945461,Cartão,Filial A
+82,Patrícia,omega 3,probiotica,22959.0,2.0,2025-09-15 18:14:51.945468,Não informado,Não informado
+83,João,bcaa,max titanium,16404.0,2.0,2024-11-30 18:14:51.945475,Pix,Não informado
+85,Camila,multivitaminico,probiotica,5624.0,2.0,2025-05-12 18:14:51.945494,Pix,Não informado
+86,Bruna,barra proteica,atlhetica nutrition,22529.0,1.0,2025-04-30 18:14:51.945507,Cartão,Filial A
+87,Mariana,glutamina,probiotica,20855.0,2.0,2025-09-22 18:14:51.945519,Dinheiro,Não informado
+88,Rodrigo,barra proteica,growth supplements,8066.0,1.0,2025-09-10 18:14:51.945531,Cartao,Não informado
+89,Mariana,whey protein,max titanium,19377.0,3.0,2025-06-25 18:14:51.945538,Cartao,Loja 1
+90,Gabriela,whey protein,universal,19311.0,1.0,2024-11-27 18:14:51.945545,Cartao,Loja 2
+91,Rafael,albumina,atlhetica nutrition,13036.0,3.0,2025-07-16 18:14:51.945553,Cartao,Não informado
+92,Rafael,hipercalorico,integralmedica,20074.0,1.0,2025-04-07 18:14:51.945560,Dinheiro,Filial A
+93,Fernanda,bcaa,probiotica,22614.0,1.0,32/13/2023,Não informado,Loja 2
+94,Paulo,pre-treino,optimum nutrition,15969.0,2.0,2025-06-09 18:14:51.945579,Cartao,Loja 1
+95,João,multivitaminico,probiotica,20999.0,3.0,2025-05-29 18:14:51.945592,Pix,Loja 2
+96,Fernanda,creatina,growth supplements,20521.0,1.0,2025-02-25 18:14:51.945604,Cartao,Loja 1
+97,Paulo,barra proteica,probiotica,17704.0,1.0,2025-01-17 18:14:51.945616,Cartão,Filial A
+98,Paulo,multivitaminico,bodyaction,22613.0,1.0,32/13/2023,Cartao,Loja 1
+99,Diego,glutamina,max titanium,2468.0,2.0,2025-06-11 18:14:51.945633,Cartão,Loja 1
+100,Gabriela,bcaa,growth supplements,14264.0,1.0,2025-05-23 18:14:51.945640,Não informado,Não informado
+101,Mariana,multivitaminico,black skull,24371.0,2.0,2025-09-27 18:14:51.945647,Dinheiro,Não informado
+102,Ana,glutamina,midway,19016.0,2.0,2025-07-24 18:14:51.945654,Não informado,Loja 1
+103,Diego,multivitaminico,growth supplements,1587.0,2.0,2025-02-18 18:14:51.945660,Cartao,Loja 1
+104,Carlos,creatina,atlhetica nutrition,23557.0,2.0,2025-08-16 18:14:51.945667,Dinheiro,Não informado
+105,Gabriela,omega 3,max titanium,7317.0,3.0,2025-07-23 18:14:51.945674,Cartao,Loja 1
+107,Diego,pre-treino,bodyaction,22157.0,2.0,2025-01-10 18:14:51.945688,Cartão,Loja 2
+108,João,hipercalorico,probiotica,5858.0,2.0,2024-10-21 18:14:51.945696,Pix,Não informado
+109,Diego,barra proteica,integralmedica,13131.0,2.0,2024-11-27 18:14:51.945703,Cartao,Loja 1
+110,Bruna,barra proteica,max titanium,5799.0,3.0,2025-04-27 18:14:51.945711,Não informado,Filial A
+111,Camila,glutamina,optimum nutrition,18905.0,2.0,2025-02-01 18:14:51.945719,Cartao,Filial A
+112,Fernanda,omega 3,black skull,9557.0,2.0,2024-12-14 18:14:51.945725,Pix,Loja 2
+113,Rodrigo,albumina,black skull,17261.0,3.0,2025-06-24 18:14:51.945732,Pix,Filial A
+114,João,multivitaminico,black skull,21608.0,2.0,2025-03-22 18:14:51.945740,Cartao,Filial A
+115,Camila,barra proteica,black skull,21262.0,2.0,2025-06-25 18:14:51.945746,Pix,Não informado
+116,Diego,omega 3,midway,17562.0,2.0,2025-03-15 18:14:51.945754,Dinheiro,Loja 2
+117,Carlos,albumina,growth supplements,10368.0,2.0,32/13/2023,Não informado,Loja 1
+118,Ana,creatina,black skull,17073.0,3.0,2025-05-31 18:14:51.945768,Não informado,Filial A
+119,Juliana,pre-treino,universal,6824.0,3.0,2025-01-24 18:14:51.945776,Dinheiro,Não informado
+120,João,pre-treino,integralmedica,18423.0,2.0,2025-02-13 18:14:51.945783,Cartão,Loja 1
+121,Bruna,multivitaminico,universal,20301.0,2.0,2025-01-04 18:14:51.945790,Cartão,Não informado
+122,Fernanda,barra proteica,probiotica,18979.0,2.0,2025-06-10 18:14:51.945797,Cartao,Filial A
+123,João,glutamina,optimum nutrition,1791.0,1.0,2025-03-14 18:14:51.945804,Pix,Não informado
+124,Ana,multivitaminico,universal,12332.0,2.0,2025-06-09 18:14:51.946125,Não informado,Loja 2
+125,Rodrigo,whey protein,probiotica,18906.0,2.0,2025-05-22 18:14:51.946146,Pix,Loja 2
+126,Rodrigo,hipercalorico,probiotica,22436.0,2.0,2025-05-05 18:14:51.946160,Cartao,Loja 2
+127,João,whey protein,max titanium,8575.0,3.0,2025-06-30 18:14:51.946230,Dinheiro,Loja 2
+129,Lucas,glutamina,max titanium,5845.0,3.0,2025-02-06 18:14:51.946260,Cartao,Não informado
+130,Fernanda,omega 3,optimum nutrition,1711.0,3.0,2025-01-04 18:14:51.946275,Dinheiro,Não informado
+131,Mariana,whey protein,atlhetica nutrition,12651.0,2.0,2025-01-23 18:14:51.946288,Cartão,Loja 2
+132,Bruna,bcaa,integralmedica,5328.0,2.0,2025-03-09 18:14:51.946303,Cartao,Filial A
+133,Camila,pre-treino,growth supplements,7026.0,2.0,2024-10-30 18:14:51.946316,Cartão,Filial A
+134,Rafael,omega 3,optimum nutrition,15134.0,3.0,32/13/2023,Dinheiro,Filial A
+135,Ana,multivitaminico,optimum nutrition,21024.0,2.0,2025-02-20 18:14:51.946345,Cartão,Loja 1
+136,Mariana,hipercalorico,black skull,17337.0,1.0,32/13/2023,Dinheiro,Loja 2
+137,Bruna,barra proteica,integralmedica,9212.0,1.0,2025-05-17 18:14:51.946367,Cartão,Loja 2
+138,Diego,bcaa,max titanium,19558.0,3.0,2024-12-08 18:14:51.946375,Pix,Filial A
+139,Fernanda,bcaa,midway,22932.0,2.0,2025-01-25 18:14:51.946382,Não informado,Filial A
+140,Diego,hipercalorico,black skull,2067.0,2.0,2025-08-10 18:14:51.946393,Não informado,Filial A
+141,Bruna,hipercalorico,max titanium,18258.0,1.0,2025-02-18 18:14:51.946401,Cartao,Loja 2
+142,Bruna,multivitaminico,atlhetica nutrition,14837.0,2.0,2025-02-21 18:14:51.946408,Pix,Loja 2
+143,Lucas,bcaa,midway,20924.0,2.0,2025-08-13 18:14:51.946416,Dinheiro,Loja 1
+144,Ana,multivitaminico,atlhetica nutrition,18321.0,3.0,2025-04-13 18:14:51.946424,Não informado,Loja 1
+145,Ana,barra proteica,integralmedica,10347.0,1.0,2024-11-20 18:14:51.946433,Cartão,Não informado
+146,Lucas,glutamina,bodyaction,5641.0,2.0,2025-02-10 18:14:51.946447,Não informado,Filial A
+147,Patrícia,hipercalorico,black skull,19065.0,2.0,2025-07-31 18:14:51.946460,Cartao,Loja 2
+148,Mariana,creatina,atlhetica nutrition,7452.0,3.0,2024-10-01 18:14:51.946473,Cartao,Loja 1
+149,Rafael,bcaa,growth supplements,8731.0,2.0,2024-10-01 18:14:51.946486,Cartao,Loja 2
+150,Rodrigo,albumina,atlhetica nutrition,8679.0,3.0,2025-03-01 18:14:51.946500,Pix,Loja 2
+151,Ana,bcaa,black skull,20417.0,3.0,32/13/2023,Cartao,Loja 2
+152,João,bcaa,bodyaction,1681.0,1.0,2025-02-09 18:14:51.946532,Não informado,Filial A
+153,Fernanda,multivitaminico,universal,21591.0,2.0,2025-04-21 18:14:51.946543,Dinheiro,Não informado
+154,Patrícia,glutamina,probiotica,5086.0,2.0,2025-05-30 18:14:51.946551,Cartao,Loja 1
+155,Carlos,glutamina,universal,20336.0,1.0,2025-01-18 18:14:51.946558,Dinheiro,Filial A
+156,Juliana,creatina,universal,9005.0,2.0,2024-11-02 18:14:51.946566,Cartao,Loja 1
+157,Carlos,bcaa,integralmedica,23119.0,1.0,2025-05-05 18:14:51.946575,Não informado,Loja 1
+158,Carlos,bcaa,growth supplements,20169.0,2.0,2025-04-10 18:14:51.946583,Não informado,Não informado
+159,Fernanda,creatina,max titanium,21132.0,1.0,2024-11-16 18:14:51.946591,Cartão,Loja 1
+160,Mariana,bcaa,bodyaction,12028.0,2.0,2025-08-07 18:14:51.946599,Cartao,Loja 2
+161,Mariana,pre-treino,midway,9535.0,2.0,2024-12-18 18:14:51.946613,Cartao,Filial A
+162,Gabriela,albumina,on,18292.0,1.0,2025-04-21 18:14:51.946626,Cartão,Loja 2
+163,Rodrigo,creatina,max titanium,16032.0,1.0,2024-11-07 18:14:51.946639,Pix,Não informado
+164,Patrícia,whey protein,black skull,21314.0,2.0,2025-08-22 18:14:51.946653,Pix,Loja 1
+165,Diego,glutamina,growth supplements,2239.0,1.0,2025-03-28 18:14:51.946661,Pix,Filial A
+166,Rafael,creatina,max titanium,16004.0,3.0,2024-12-21 18:14:51.946670,Cartão,Não informado
+167,Juliana,whey protein,max titanium,6375.0,1.0,32/13/2023,Pix,Não informado
+168,Fernanda,creatina,bodyaction,8703.0,1.0,2024-11-11 18:14:51.946687,Cartao,Loja 2
+169,Paulo,bcaa,bodyaction,22501.0,2.0,2025-01-20 18:14:51.946700,Cartão,Não informado
+170,João,barra proteica,bodyaction,13231.0,1.0,2024-10-03 18:14:51.946712,Não informado,Não informado
+171,Ana,creatina,black skull,16604.0,1.0,2025-06-03 18:14:51.946720,Cartão,Loja 1
+172,Gabriela,hipercalorico,max titanium,21599.0,2.0,2025-02-13 18:14:51.946728,Cartão,Filial A
+173,Rafael,hipercalorico,black skull,9136.0,2.0,2025-01-22 18:14:51.946740,Pix,Não informado
+174,Ana,glutamina,growth supplements,15486.0,3.0,2025-07-19 18:14:51.946753,Dinheiro,Não informado
+175,Juliana,whey protein,max titanium,13987.0,2.0,2025-03-14 18:14:51.946767,Cartao,Loja 2
+176,Diego,bcaa,optimum nutrition,17838.0,3.0,2025-01-05 18:14:51.946780,Cartão,Filial A
+177,Rodrigo,omega 3,growth supplements,22976.0,2.0,2024-11-12 18:14:51.946788,Não informado,Loja 1
+178,Mariana,whey protein,bodyaction,8747.0,2.0,2025-05-24 18:14:51.946795,Pix,Loja 2
+179,Gabriela,hipercalorico,midway,8925.0,2.0,2025-04-10 18:14:51.946803,Dinheiro,Filial A
+180,Diego,pre-treino,max titanium,22331.0,1.0,2025-08-08 18:14:51.946811,Não informado,Não informado
+181,Paulo,bcaa,atlhetica nutrition,13183.0,2.0,2025-06-14 18:14:51.946818,Dinheiro,Loja 1
+182,Carlos,glutamina,probiotica,18146.0,2.0,2025-01-22 18:14:51.946826,Dinheiro,Não informado
+183,Camila,albumina,probiotica,11979.0,2.0,2025-09-16 18:14:51.946834,Não informado,Loja 1
+184,Gabriela,glutamina,probiotica,9181.0,2.0,2025-06-06 18:14:51.946842,Cartão,Loja 1
+185,Paulo,pre-treino,black skull,21672.0,2.0,32/13/2023,Dinheiro,Não informado
+186,Carlos,creatina,integralmedica,8324.0,3.0,2025-02-10 18:14:51.946858,Não informado,Loja 2
+187,Diego,hipercalorico,optimum nutrition,19668.0,2.0,2025-03-06 18:14:51.946866,Não informado,Não informado
+188,Camila,creatina,integralmedica,23991.0,2.0,2025-09-02 18:14:51.946877,Não informado,Loja 2
+189,Juliana,bcaa,midway,6671.0,2.0,2025-05-19 18:14:51.946888,Dinheiro,Loja 2
+190,Ana,hipercalorico,integralmedica,15359.0,2.0,2024-11-09 18:14:51.946900,Pix,Não informado
+191,Mariana,glutamina,growth supplements,18818.0,1.0,2025-04-17 18:14:51.946912,Não informado,Loja 1
+192,Carlos,pre-treino,optimum nutrition,20749.0,2.0,2025-04-02 18:14:51.946920,Cartão,Filial A
+193,Juliana,glutamina,integralmedica,14823.0,2.0,2025-07-02 18:14:51.946927,Pix,Loja 1
+194,Rafael,hipercalorico,on,10226.0,3.0,2025-08-15 18:14:51.946947,Não informado,Filial A
+195,Fernanda,bcaa,probiotica,24813.0,2.0,2025-04-24 18:14:51.946954,Não informado,Não informado
+196,Paulo,whey protein,optimum nutrition,22121.0,1.0,2024-11-14 18:14:51.946965,Não informado,Loja 2
+197,Mariana,creatina,max titanium,22804.0,3.0,2024-11-13 18:14:51.946978,Dinheiro,Não informado
+198,Diego,pre-treino,probiotica,8097.0,3.0,2025-07-04 18:14:51.946991,Pix,Não informado
+199,Patrícia,bcaa,integralmedica,9277.0,1.0,2025-02-05 18:14:51.947005,Cartao,Filial A
+200,Gabriela,hipercalorico,atlhetica nutrition,13066.0,3.0,2024-12-25 18:14:51.947014,Pix,Loja 2
+201,Rodrigo,whey protein,black skull,16514.0,1.0,2025-06-06 18:14:51.947022,Pix,Loja 2
+202,Fernanda,omega 3,black skull,21635.0,1.0,2025-05-04 18:14:51.947030,Cartão,Filial A
+203,João,pre-treino,atlhetica nutrition,2267.0,2.0,2025-08-08 18:14:51.947038,Não informado,Não informado
+204,Fernanda,multivitaminico,bodyaction,6828.0,2.0,2025-03-06 18:14:51.947046,Dinheiro,Loja 1
+205,Camila,hipercalorico,max titanium,20168.0,2.0,2025-01-16 18:14:51.947058,Não informado,Loja 1
+207,Gabriela,multivitaminico,midway,5061.0,3.0,2024-11-21 18:14:51.947079,Dinheiro,Loja 1
+208,Carlos,glutamina,bodyaction,10845.0,3.0,2025-09-16 18:14:51.947091,Cartao,Loja 2
+209,Mariana,bcaa,bodyaction,11754.0,1.0,2024-10-08 18:14:51.947103,Pix,Loja 2
+210,Fernanda,omega 3,atlhetica nutrition,14848.0,1.0,2025-01-07 18:14:51.947111,Cartão,Loja 2
+211,Bruna,whey protein,growth supplements,22691.0,1.0,2025-03-16 18:14:51.947119,Cartao,Loja 1
+212,Rafael,pre-treino,probiotica,13596.0,1.0,2025-01-24 18:14:51.947127,Cartao,Não informado
+213,Juliana,omega 3,probiotica,24263.0,1.0,2025-01-02 18:14:51.947135,Dinheiro,Filial A
+214,Patrícia,pre-treino,bodyaction,9239.0,1.0,2025-09-02 18:14:51.947142,Pix,Não informado
+215,Paulo,whey protein,atlhetica nutrition,10787.0,2.0,2025-05-22 18:14:51.947153,Dinheiro,Não informado
+216,Juliana,barra proteica,universal,2061.0,2.0,2025-08-15 18:14:51.947166,Pix,Loja 2
+217,Fernanda,albumina,midway,5425.0,2.0,2025-07-02 18:14:51.947180,Cartão,Loja 2
+218,Rodrigo,pre-treino,universal,13156.0,2.0,2025-07-12 18:14:51.947193,Cartão,Não informado
+219,Juliana,hipercalorico,optimum nutrition,24894.0,3.0,2024-10-21 18:14:51.947205,Pix,Loja 2
+220,Camila,omega 3,growth supplements,22945.0,1.0,2025-07-19 18:14:51.947219,Não informado,Não informado
+221,Rafael,whey protein,integralmedica,7932.0,2.0,2024-12-22 18:14:51.947230,Cartao,Filial A
+222,Bruna,creatina,bodyaction,18713.0,3.0,2024-12-11 18:14:51.947242,Cartão,Filial A
+223,Rodrigo,pre-treino,integralmedica,15181.0,2.0,2025-09-14 18:14:51.947249,Dinheiro,Não informado
+224,Juliana,pre-treino,bodyaction,6252.0,2.0,2025-01-15 18:14:51.947257,Cartão,Loja 2
+225,Rodrigo,barra proteica,growth supplements,17241.0,1.0,2025-04-18 18:14:51.947266,Cartao,Loja 2
+226,Rodrigo,omega 3,optimum nutrition,12367.0,2.0,2025-02-16 18:14:51.947274,Pix,Não informado
+227,Mariana,whey protein,integralmedica,7601.0,2.0,2025-08-13 18:14:51.947281,Cartao,Não informado
+228,Camila,hipercalorico,midway,10271.0,3.0,2025-08-26 18:14:51.947288,Dinheiro,Loja 2
+229,Diego,pre-treino,atlhetica nutrition,23316.0,1.0,32/13/2023,Dinheiro,Loja 1
+230,Carlos,barra proteica,probiotica,18393.0,3.0,2025-03-21 18:14:51.947313,Dinheiro,Não informado
+231,Carlos,omega 3,growth supplements,5956.0,1.0,2025-08-12 18:14:51.947325,Pix,Loja 1
+232,João,multivitaminico,max titanium,23101.0,2.0,2025-06-26 18:14:51.947338,Dinheiro,Loja 1
+233,Camila,multivitaminico,integralmedica,24474.0,2.0,2024-10-13 18:14:51.947356,Dinheiro,Não informado
+234,Rodrigo,pre-treino,max titanium,11369.0,2.0,2025-09-18 18:14:51.947366,Não informado,Não informado
+235,Bruna,creatina,universal,15366.0,1.0,2025-03-27 18:14:51.947377,Cartao,Loja 2
+236,Carlos,bcaa,atlhetica nutrition,22469.0,2.0,2025-08-07 18:14:51.947389,Cartao,Loja 2
+237,Paulo,creatina,integralmedica,12959.0,1.0,2024-12-18 18:14:51.947401,Pix,Loja 2
+238,Bruna,barra proteica,bodyaction,23372.0,2.0,2024-10-25 18:14:51.947409,Cartao,Filial A
+239,Fernanda,glutamina,midway,1759.0,2.0,2024-11-13 18:14:51.947418,Cartao,Loja 1
+240,Paulo,multivitaminico,probiotica,892.0,1.0,2024-11-18 18:14:51.947426,Cartao,Loja 1
+241,Lucas,creatina,optimum nutrition,7998.0,2.0,2025-07-13 18:14:51.947434,Dinheiro,Filial A
+242,Fernanda,barra proteica,growth supplements,5013.0,2.0,2025-03-25 18:14:51.947442,Pix,Loja 1
+243,Gabriela,albumina,midway,1846.0,2.0,2025-04-07 18:14:51.947449,Pix,Filial A
+244,Mariana,omega 3,probiotica,8714.0,3.0,2025-03-13 18:14:51.947457,Dinheiro,Loja 2
+245,Fernanda,barra proteica,integralmedica,8732.0,2.0,2025-06-30 18:14:51.947465,Pix,Não informado
+246,Mariana,barra proteica,probiotica,20634.0,1.0,2024-12-17 18:14:51.947472,Pix,Filial A
+247,Ana,multivitaminico,bodyaction,2046.0,1.0,2025-06-22 18:14:51.947480,Não informado,Loja 1
+248,Camila,omega 3,max titanium,8983.0,2.0,2025-05-15 18:14:51.947488,Cartão,Filial A
+249,João,hipercalorico,optimum nutrition,9332.0,2.0,2025-02-27 18:14:51.947495,Não informado,Loja 1
+250,João,hipercalorico,growth supplements,18943.0,1.0,2025-09-11 18:14:51.947503,Dinheiro,Não informado
+251,Bruna,barra proteica,midway,21698.0,2.0,2025-03-29 18:14:51.947510,Não informado,Filial A
+252,Bruna,bcaa,bodyaction,6167.0,2.0,2025-02-11 18:14:51.947518,Pix,Filial A
+253,Rodrigo,bcaa,bodyaction,15827.0,3.0,2025-04-20 18:14:51.947526,Não informado,Filial A
+254,Mariana,omega 3,max titanium,11646.0,1.0,2025-09-08 18:14:51.947534,Pix,Filial A
+255,Gabriela,pre-treino,max titanium,22662.0,3.0,2025-08-25 18:14:51.947541,Pix,Filial A
+256,Diego,whey protein,universal,11065.0,2.0,2025-03-16 18:14:51.947549,Cartao,Loja 2
+257,Diego,pre-treino,optimum nutrition,19938.0,2.0,2025-03-25 18:14:51.947557,Cartão,Loja 2
+258,Juliana,bcaa,max titanium,9004.0,1.0,2024-11-13 18:14:51.947565,Cartão,Loja 1
+259,Bruna,whey protein,universal,14264.0,2.0,2025-03-07 18:14:51.947575,Cartão,Não informado
+260,Mariana,bcaa,atlhetica nutrition,10313.0,1.0,2025-04-16 18:14:51.947582,Cartão,Não informado
+261,Bruna,omega 3,growth supplements,7419.0,2.0,2024-10-13 18:14:51.947591,Cartao,Loja 2
+262,Camila,barra proteica,growth supplements,16337.0,2.0,2025-08-09 18:14:51.947601,Pix,Loja 1
+263,Gabriela,glutamina,probiotica,24283.0,2.0,2025-04-19 18:14:51.947608,Pix,Filial A
+264,Bruna,creatina,optimum nutrition,23838.0,3.0,2024-12-08 18:14:51.947617,Cartao,Loja 1
+265,Mariana,multivitaminico,midway,6398.0,2.0,2025-01-03 18:14:51.947626,Cartão,Loja 2
+266,Diego,albumina,bodyaction,20055.0,2.0,2025-09-02 18:14:51.947634,Dinheiro,Loja 1
+267,Camila,whey protein,midway,15069.0,2.0,2024-10-10 18:14:51.947642,Pix,Filial A
+268,Mariana,pre-treino,growth supplements,21272.0,2.0,2025-04-28 18:14:51.947650,Cartao,Loja 1
+269,Rodrigo,barra proteica,max titanium,24082.0,1.0,2025-09-18 18:14:51.947658,Não informado,Loja 2
+270,Juliana,barra proteica,max titanium,19698.0,2.0,2025-09-27 18:14:51.947666,Cartao,Loja 1
+271,João,barra proteica,max titanium,8036.0,2.0,2025-03-04 18:14:51.947676,Dinheiro,Loja 1
+272,Carlos,barra proteica,max titanium,8614.0,2.0,2025-07-22 18:14:51.947688,Não informado,Não informado
+273,Camila,pre-treino,probiotica,11746.0,2.0,2024-10-31 18:14:51.947703,Pix,Loja 1
+274,Mariana,glutamina,growth supplements,7812.0,2.0,2024-10-24 18:14:51.947716,Dinheiro,Loja 2
+277,Rodrigo,whey protein,integralmedica,13449.0,2.0,2024-12-18 18:14:51.947741,Cartão,Loja 2
+278,Lucas,barra proteica,max titanium,9564.0,1.0,2025-04-07 18:14:51.947749,Dinheiro,Loja 1
+279,João,glutamina,growth supplements,14928.0,3.0,2025-02-25 18:14:51.947757,Pix,Loja 1
+280,Rafael,multivitaminico,atlhetica nutrition,9922.0,3.0,2025-02-05 18:14:51.947768,Cartão,Loja 1
+281,Fernanda,whey protein,bodyaction,19734.0,2.0,2025-03-09 18:14:51.947781,Cartão,Não informado
+282,Mariana,hipercalorico,bodyaction,7148.0,1.0,2025-04-07 18:14:51.947804,Cartao,Loja 1
+283,João,omega 3,probiotica,24376.0,3.0,2025-01-21 18:14:51.947814,Cartao,Loja 2
+284,Carlos,pre-treino,integralmedica,13936.0,2.0,2025-09-14 18:14:51.947822,Não informado,Loja 1
+285,Rafael,pre-treino,probiotica,23775.0,2.0,2025-02-18 18:14:51.947830,Cartão,Filial A
+286,Lucas,creatina,optimum nutrition,13296.0,1.0,2025-08-26 18:14:51.947838,Cartão,Não informado
+287,Lucas,multivitaminico,black skull,9719.0,3.0,32/13/2023,Dinheiro,Loja 1
+288,Rafael,bcaa,bodyaction,16959.0,2.0,2024-11-06 18:14:51.947858,Cartão,Loja 2
+289,Diego,barra proteica,universal,13218.0,2.0,2025-06-11 18:14:51.947871,Cartão,Não informado
+290,Diego,barra proteica,integralmedica,18778.0,3.0,2024-12-05 18:14:51.947881,Cartão,Não informado
+291,Juliana,whey protein,black skull,18206.0,2.0,2024-12-27 18:14:51.947889,Cartão,Loja 1
+292,Bruna,whey protein,growth supplements,21992.0,1.0,2025-06-01 18:14:51.947899,Não informado,Não informado
+293,Camila,bcaa,optimum nutrition,17519.0,1.0,2025-08-24 18:14:51.947912,Cartao,Filial A
+294,Patrícia,omega 3,optimum nutrition,19749.0,3.0,2025-02-17 18:14:51.947934,Não informado,Loja 2
+295,Ana,whey protein,optimum nutrition,8597.0,3.0,2024-11-29 18:14:51.947948,Cartão,Loja 2
+296,Fernanda,multivitaminico,integralmedica,8009.0,2.0,2024-10-24 18:14:51.947965,Pix,Loja 1
+297,Lucas,albumina,max titanium,588.0,2.0,2025-01-23 18:14:51.947973,Não informado,Loja 2
+298,Rafael,hipercalorico,optimum nutrition,17824.0,2.0,2024-10-05 18:14:51.947981,Não informado,Não informado
+299,Bruna,omega 3,midway,8034.0,3.0,2025-08-08 18:14:51.947988,Dinheiro,Filial A
+301,Camila,hipercalorico,optimum nutrition,17039.0,2.0,2025-08-28 18:14:51.948003,Cartão,Loja 2
+302,Rodrigo,creatina,probiotica,21297.0,2.0,2025-08-05 18:14:51.948010,Cartao,Não informado
+303,Camila,whey protein,growth supplements,13012.0,2.0,2025-03-29 18:14:51.948019,Pix,Filial A
+304,Diego,bcaa,universal,10783.0,2.0,2025-08-28 18:14:51.948029,Cartao,Loja 1
+305,Juliana,omega 3,bodyaction,15821.0,2.0,2025-03-08 18:14:51.948042,Não informado,Loja 2
+306,Carlos,glutamina,bodyaction,11529.0,2.0,2025-05-17 18:14:51.948057,Não informado,Loja 2
+307,Paulo,barra proteica,optimum nutrition,18774.0,3.0,2025-04-22 18:14:51.948068,Cartão,Loja 1
+308,Carlos,barra proteica,integralmedica,12226.0,1.0,2025-04-03 18:14:51.948081,Cartao,Loja 1
+309,Bruna,whey protein,bodyaction,13216.0,3.0,2025-04-15 18:14:51.948095,Cartão,Não informado
+310,Diego,whey protein,midway,16607.0,2.0,2025-03-21 18:14:51.948107,Pix,Não informado
+312,Juliana,glutamina,probiotica,7617.0,2.0,2025-03-18 18:14:51.948134,Dinheiro,Não informado
+313,Rafael,glutamina,atlhetica nutrition,5183.0,2.0,2025-07-31 18:14:51.948146,Pix,Loja 2
+314,Juliana,multivitaminico,optimum nutrition,6347.0,2.0,2025-05-09 18:14:51.948157,Cartão,Loja 1
+315,Rafael,omega 3,bodyaction,23089.0,2.0,2025-01-26 18:14:51.948167,Não informado,Loja 2
+316,João,creatina,atlhetica,21038.0,2.0,2025-05-18 18:14:51.948174,Cartao,Loja 1
+317,Mariana,creatina,bodyaction,11843.0,2.0,32/13/2023,Não informado,Filial A
+318,Rodrigo,bcaa,bodyaction,18894.0,3.0,2025-03-28 18:14:51.948194,Pix,Loja 1
+319,Ana,hipercalorico,black skull,8936.0,2.0,2025-07-13 18:14:51.948209,Cartao,Filial A
+320,Juliana,omega 3,optimum nutrition,6697.0,2.0,2025-05-28 18:14:51.948221,Dinheiro,Não informado
+321,Mariana,whey protein,bodyaction,14495.0,1.0,2025-08-26 18:14:51.948244,Cartao,Loja 2
+322,Rodrigo,whey protein,probiotica,9591.0,2.0,2025-05-16 18:14:51.948253,Dinheiro,Filial A
+324,Patrícia,albumina,bodyaction,6319.0,1.0,2025-09-22 18:14:51.948273,Pix,Loja 2
+325,Gabriela,barra proteica,bodyaction,1272.0,2.0,2024-10-11 18:14:51.948288,Pix,Filial A
+326,Diego,barra proteica,max titanium,12537.0,2.0,2024-11-27 18:14:51.948299,Cartao,Filial A
+327,Mariana,glutamina,bodyaction,9709.0,1.0,2024-11-03 18:14:51.948308,Cartao,Loja 1
+328,Bruna,bcaa,integralmedica,16561.0,1.0,2025-09-07 18:14:51.948315,Cartão,Loja 2
+330,Rodrigo,glutamina,max titanium,16061.0,1.0,2024-12-02 18:14:51.948337,Cartão,Não informado
+331,Patrícia,hipercalorico,bodyaction,22327.0,1.0,32/13/2023,Cartão,Não informado
+334,Carlos,hipercalorico,midway,17304.0,2.0,2025-02-21 18:14:51.948399,Dinheiro,Filial A
+335,Fernanda,bcaa,midway,20698.0,1.0,2025-01-31 18:14:51.948411,Cartao,Loja 1
+336,Rafael,whey protein,integralmedica,22936.0,2.0,2025-09-18 18:14:51.948423,Dinheiro,Não informado
+337,Camila,albumina,bodyaction,5294.0,1.0,2024-12-11 18:14:51.948436,Dinheiro,Loja 1
+338,Juliana,multivitaminico,max titanium,18419.0,2.0,2025-08-22 18:14:51.948450,Não informado,Loja 2
+339,Patrícia,creatina,integralmedica,23861.0,2.0,2025-09-02 18:14:51.948464,Pix,Filial A
+340,Patrícia,bcaa,black skull,13702.0,2.0,2024-12-08 18:14:51.948478,Pix,Não informado
+342,Rodrigo,multivitaminico,bodyaction,1060.0,2.0,2025-07-09 18:14:51.948513,Cartao,Loja 2
+343,Carlos,bcaa,bodyaction,14629.0,1.0,2025-08-14 18:14:51.948527,Pix,Loja 1
+344,Lucas,bcaa,max titanium,13548.0,2.0,2025-03-28 18:14:51.948541,Cartao,Loja 1
+345,Rodrigo,barra proteica,optimum nutrition,5294.0,1.0,2025-01-14 18:14:51.948556,Pix,Filial A
+346,Paulo,glutamina,midway,9267.0,3.0,2025-05-10 18:14:51.948568,Cartão,Não informado
+347,Rodrigo,creatina,bodyaction,11217.0,1.0,2025-09-11 18:14:51.948580,Cartão,Loja 2
+348,Rafael,omega 3,integralmedica,22633.0,3.0,2025-01-04 18:14:51.948592,Dinheiro,Filial A
+349,Rodrigo,bcaa,black skull,13956.0,3.0,2025-04-29 18:14:51.948604,Não informado,Loja 2
+350,Fernanda,glutamina,probiotica,24381.0,1.0,2025-04-13 18:14:51.948622,Cartao,Não informado
+351,Camila,glutamina,optimum nutrition,12941.0,1.0,32/13/2023,Pix,Filial A
+352,Carlos,whey protein,growth supplements,6995.0,2.0,2025-08-12 18:14:51.948648,Cartão,Loja 2
+353,Rafael,glutamina,universal,5476.0,2.0,2025-04-21 18:14:51.948662,Pix,Loja 1
+354,Gabriela,bcaa,integralmedica,23002.0,1.0,2025-07-11 18:14:51.948677,Cartão,Loja 1
+355,Rafael,creatina,integralmedica,18728.0,3.0,2025-09-13 18:14:51.948689,Cartão,Não informado
+356,Carlos,multivitaminico,optimum nutrition,19863.0,2.0,2024-10-23 18:14:51.948700,Cartão,Loja 1
+357,Ana,hipercalorico,probiotica,18801.0,2.0,2025-04-04 18:14:51.948711,Cartão,Loja 2
+358,Bruna,whey protein,black skull,23197.0,3.0,2024-11-18 18:14:51.948723,Dinheiro,Filial A
+359,Rafael,pre-treino,atlhetica nutrition,6186.0,1.0,32/13/2023,Não informado,Não informado
+360,Camila,omega 3,optimum nutrition,9833.0,2.0,2025-06-10 18:14:51.948746,Não informado,Filial A
+361,Patrícia,barra proteica,probiotica,20175.0,1.0,2025-06-10 18:14:51.948760,Pix,Loja 1
+362,Carlos,multivitaminico,black skull,14188.0,2.0,2024-10-26 18:14:51.948771,Dinheiro,Loja 2
+363,Juliana,pre-treino,max titanium,17863.0,1.0,2025-03-31 18:14:51.948784,Não informado,Não informado
+364,Fernanda,glutamina,max titanium,7722.0,3.0,2025-02-08 18:14:51.948796,Não informado,Não informado
+365,Rafael,barra proteica,midway,12905.0,2.0,2024-10-21 18:14:51.948812,Dinheiro,Loja 1
+366,Camila,bcaa,integralmedica,5493.0,2.0,2025-02-14 18:14:51.948825,Pix,Loja 2
+367,João,omega 3,integralmedica,8418.0,1.0,2025-01-05 18:14:51.948839,Cartao,Loja 1
+368,Gabriela,albumina,max titanium,16005.0,3.0,2024-12-12 18:14:51.948851,Cartao,Loja 2
+369,Paulo,creatina,growth supplements,14575.0,2.0,2025-08-26 18:14:51.948863,Cartao,Loja 2
+370,Fernanda,barra proteica,bodyaction,6068.0,2.0,2025-01-28 18:14:51.948874,Cartão,Loja 2
+371,Fernanda,pre-treino,probiotica,6774.0,2.0,2025-07-24 18:14:51.948890,Não informado,Loja 1
+372,Carlos,hipercalorico,midway,7531.0,2.0,2025-09-11 18:14:51.948902,Cartão,Filial A
+373,Camila,bcaa,optimum nutrition,22516.0,1.0,2025-07-25 18:14:51.948914,Cartao,Filial A
+374,Camila,whey protein,growth supplements,20861.0,2.0,2025-02-06 18:14:51.948926,Não informado,Loja 1
+375,Lucas,omega 3,growth supplements,18653.0,1.0,2025-02-01 18:14:51.948938,Não informado,Loja 1
+376,Rodrigo,bcaa,probiotica,21843.0,1.0,2024-11-16 18:14:51.948950,Dinheiro,Loja 2
+378,João,hipercalorico,bodyaction,16624.0,3.0,32/13/2023,Cartao,Não informado
+379,João,glutamina,probiotica,1709.0,2.0,2025-03-16 18:14:51.948994,Cartão,Loja 1
+380,Patrícia,bcaa,integralmedica,16096.0,1.0,2024-10-17 18:14:51.949007,Não informado,Loja 1
+381,Fernanda,multivitaminico,midway,17789.0,1.0,2024-10-28 18:14:51.949020,Cartao,Filial A
+382,João,pre-treino,integralmedica,14219.0,1.0,2025-03-27 18:14:51.949033,Dinheiro,Loja 2
+383,Patrícia,pre-treino,probiotica,18369.0,2.0,2025-05-16 18:14:51.949044,Cartao,Não informado
+384,Camila,barra proteica,optimum nutrition,24807.0,3.0,2025-06-19 18:14:51.949057,Dinheiro,Não informado
+385,Rafael,barra proteica,universal,12646.0,3.0,2025-07-27 18:14:51.949069,Pix,Filial A
+386,Rafael,whey protein,midway,23798.0,2.0,2025-03-09 18:14:51.949082,Pix,Filial A
+387,Lucas,hipercalorico,integralmedica,22402.0,1.0,2025-05-16 18:14:51.949095,Cartão,Filial A
+388,Ana,glutamina,probiotica,7327.0,2.0,2025-09-01 18:14:51.949113,Cartao,Loja 2
+389,Gabriela,multivitaminico,growth supplements,14914.0,2.0,2025-07-19 18:14:51.949127,Cartão,Filial A
+390,Paulo,omega 3,bodyaction,24389.0,2.0,2025-01-14 18:14:51.949142,Pix,Filial A
+391,Rodrigo,multivitaminico,integralmedica,1883.0,2.0,2025-06-08 18:14:51.949158,Cartao,Não informado
+392,Mariana,barra proteica,universal,23221.0,2.0,2024-11-11 18:14:51.949169,Dinheiro,Não informado
+393,Camila,omega 3,atlhetica nutrition,5727.0,2.0,2025-07-26 18:14:51.949184,Dinheiro,Filial A
+395,Carlos,pre-treino,integralmedica,5536.0,2.0,2025-05-26 18:14:51.949208,Pix,Filial A
+396,Rodrigo,pre-treino,integralmedica,18986.0,2.0,2025-09-29 18:14:51.949223,Cartao,Loja 2
+397,Juliana,albumina,universal,12942.0,2.0,2025-09-06 18:14:51.949236,Cartao,Não informado
+398,Juliana,creatina,probiotica,8119.0,2.0,2024-12-18 18:14:51.949250,Dinheiro,Loja 1
+399,Rodrigo,multivitaminico,universal,10165.0,2.0,2025-05-18 18:14:51.949264,Dinheiro,Loja 2
+400,Paulo,bcaa,bodyaction,10075.0,2.0,2024-10-24 18:14:51.949280,Dinheiro,Loja 2
+401,Paulo,albumina,midway,5986.0,2.0,2025-05-27 18:14:51.949294,Cartão,Loja 1
+403,Camila,creatina,universal,12986.0,3.0,2025-03-16 18:14:51.949326,Pix,Não informado
+404,Ana,albumina,integralmedica,13562.0,2.0,2024-12-14 18:14:51.949336,Pix,Filial A
+405,Bruna,glutamina,max titanium,16819.0,2.0,2025-08-30 18:14:51.949349,Cartão,Loja 2
+406,Ana,glutamina,growth supplements,7719.0,1.0,2025-06-18 18:14:51.949360,Cartao,Não informado
+407,Diego,omega 3,growth supplements,8299.0,1.0,2024-11-25 18:14:51.949373,Dinheiro,Loja 2
+409,Carlos,barra proteica,atlhetica nutrition,19502.0,2.0,2025-07-28 18:14:51.949399,Dinheiro,Loja 1
+411,Bruna,omega 3,bodyaction,16448.0,1.0,2025-02-27 18:14:51.949420,Cartao,Filial A
+412,Bruna,whey protein,growth supplements,14405.0,3.0,2024-12-14 18:14:51.949451,Dinheiro,Não informado
+413,Diego,creatina,atlhetica nutrition,9118.0,1.0,2025-06-30 18:14:51.949463,Cartão,Loja 2
+414,Fernanda,bcaa,universal,17282.0,3.0,2024-11-20 18:14:51.949474,Pix,Não informado
+415,Gabriela,hipercalorico,black skull,9428.0,3.0,2024-11-20 18:14:51.949486,Não informado,Loja 2
+416,Juliana,barra proteica,black skull,22618.0,2.0,2025-07-17 18:14:51.949498,Não informado,Filial A
+417,Fernanda,hipercalorico,probiotica,20411.0,3.0,2025-08-09 18:14:51.949509,Cartão,Loja 1
+418,Camila,barra proteica,integralmedica,11536.0,2.0,2025-05-06 18:14:51.949521,Cartao,Filial A
+420,Rodrigo,whey protein,atlhetica nutrition,22275.0,3.0,2025-01-02 18:14:51.949544,Cartao,Loja 2
+421,Rafael,barra proteica,optimum nutrition,21123.0,1.0,2025-05-19 18:14:51.949557,Não informado,Filial A
+422,João,glutamina,probiotica,1242.0,2.0,2025-06-24 18:14:51.949570,Dinheiro,Loja 2
+423,Ana,pre-treino,integralmedica,11025.0,2.0,2025-01-14 18:14:51.949583,Cartao,Loja 1
+424,Ana,omega 3,atlhetica nutrition,10612.0,2.0,2024-10-30 18:14:51.949606,Cartao,Não informado
+425,Camila,glutamina,growth supplements,9568.0,1.0,2025-07-08 18:14:51.949621,Não informado,Filial A
+426,Bruna,hipercalorico,atlhetica nutrition,8979.0,2.0,2025-09-25 18:14:51.949636,Dinheiro,Filial A
+427,Bruna,barra proteica,growth supplements,14369.0,2.0,2025-02-08 18:14:51.949657,Cartão,Não informado
+428,Rodrigo,hipercalorico,midway,19968.0,2.0,2025-09-01 18:14:51.949671,Dinheiro,Loja 2
+430,Carlos,multivitaminico,integralmedica,21286.0,3.0,2024-10-26 18:14:51.949695,Cartao,Loja 1
+431,Rodrigo,multivitaminico,atlhetica nutrition,21648.0,3.0,2025-09-04 18:14:51.949712,Não informado,Loja 2
+432,Fernanda,multivitaminico,integralmedica,8111.0,3.0,2025-03-16 18:14:51.949729,Não informado,Filial A
+433,Paulo,glutamina,integralmedica,14027.0,2.0,2025-06-26 18:14:51.949743,Cartão,Loja 1
+434,Ana,creatina,growth supplements,13319.0,1.0,2025-02-09 18:14:51.949755,Cartao,Filial A
+435,Paulo,whey protein,midway,17345.0,3.0,2025-08-04 18:14:51.949765,Dinheiro,Loja 2
+436,Mariana,multivitaminico,probiotica,12214.0,2.0,2025-07-01 18:14:51.949776,Pix,Filial A
+438,Fernanda,barra proteica,black skull,12484.0,3.0,2025-08-24 18:14:51.949798,Pix,Loja 2
+439,Juliana,multivitaminico,integralmedica,23953.0,2.0,2025-05-15 18:14:51.949809,Cartao,Não informado
+440,Rafael,bcaa,integralmedica,15855.0,1.0,2024-10-30 18:14:51.949832,Dinheiro,Loja 2
+441,Lucas,glutamina,universal,20149.0,2.0,2025-05-27 18:14:51.949846,Dinheiro,Não informado
+442,Mariana,barra proteica,integralmedica,10184.0,3.0,2025-08-11 18:14:51.949858,Cartão,Loja 2
+443,Gabriela,omega 3,black skull,22111.0,2.0,2025-07-14 18:14:51.949869,Dinheiro,Loja 1
+444,Rafael,glutamina,max titanium,15869.0,3.0,2025-09-25 18:14:51.949881,Não informado,Loja 1
+445,Fernanda,albumina,universal,21736.0,2.0,2024-12-12 18:14:51.949892,Cartao,Não informado
+446,Gabriela,omega 3,bodyaction,13035.0,3.0,2025-07-31 18:14:51.949903,Dinheiro,Loja 2
+447,Patrícia,bcaa,universal,5342.0,2.0,2025-07-08 18:14:51.949914,Não informado,Loja 2
+448,Juliana,creatina,bodyaction,22317.0,2.0,2025-07-13 18:14:51.949926,Cartao,Filial A
+449,Lucas,omega 3,probiotica,22504.0,2.0,2024-10-12 18:14:51.949937,Cartão,Loja 1
+450,Ana,albumina,bodyaction,6927.0,2.0,2025-06-30 18:14:51.949949,Não informado,Loja 2
+451,Fernanda,whey protein,integralmedica,1820.0,1.0,2025-02-11 18:14:51.949962,Cartao,Loja 2
+452,Rodrigo,multivitaminico,probiotica,2264.0,2.0,2025-06-12 18:14:51.949976,Cartao,Loja 1
+453,Fernanda,albumina,bodyaction,8541.0,3.0,32/13/2023,Cartão,Loja 2
+454,Mariana,omega 3,probiotica,21983.0,2.0,2025-02-05 18:14:51.950001,Cartão,Não informado
+455,Rafael,whey protein,optimum nutrition,17583.0,1.0,2024-11-08 18:14:51.950015,Não informado,Loja 1
+456,Rodrigo,glutamina,integralmedica,14213.0,2.0,2024-12-07 18:14:51.950027,Dinheiro,Filial A
+457,Rafael,multivitaminico,integralmedica,2144.0,3.0,2024-12-09 18:14:51.950040,Dinheiro,Filial A
+458,Diego,pre-treino,midway,17047.0,1.0,2025-02-14 18:14:51.950059,Dinheiro,Loja 1
+459,Diego,glutamina,midway,6259.0,2.0,2025-09-18 18:14:51.950073,Não informado,Não informado
+460,Patrícia,multivitaminico,midway,24072.0,3.0,2025-08-03 18:14:51.950086,Dinheiro,Filial A
+461,Rodrigo,multivitaminico,probiotica,7136.0,1.0,2025-05-17 18:14:51.950099,Cartão,Loja 2
+462,Gabriela,omega 3,atlhetica nutrition,5628.0,1.0,2025-03-10 18:14:51.950106,Não informado,Loja 1
+463,Ana,omega 3,black skull,16126.0,1.0,2025-04-14 18:14:51.950115,Não informado,Loja 2
+464,Lucas,barra proteica,max titanium,5291.0,3.0,32/13/2023,Dinheiro,Loja 1
+465,Gabriela,albumina,universal,12118.0,3.0,2025-03-15 18:14:51.950130,Não informado,Filial A
+466,Juliana,barra proteica,bodyaction,13977.0,1.0,2024-10-30 18:14:51.950138,Cartao,Loja 2
+467,Bruna,whey protein,probiotica,9619.0,3.0,2025-07-24 18:14:51.950146,Cartão,Não informado
+468,Diego,glutamina,bodyaction,8297.0,2.0,2025-08-01 18:14:51.950153,Pix,Não informado
+469,Rodrigo,multivitaminico,integralmedica,5158.0,3.0,2025-02-16 18:14:51.950160,Pix,Não informado
+470,Patrícia,multivitaminico,black skull,17016.0,2.0,2025-06-03 18:14:51.950167,Pix,Loja 1
+471,Diego,creatina,atlhetica nutrition,22989.0,2.0,2025-07-26 18:14:51.950194,Cartão,Loja 1
+472,Camila,multivitaminico,integralmedica,20448.0,2.0,2024-11-17 18:14:51.950207,Pix,Filial A
+473,Fernanda,albumina,black skull,22184.0,3.0,2025-01-22 18:14:51.950219,Cartão,Não informado
+474,Carlos,whey protein,growth supplements,14082.0,3.0,2024-11-07 18:14:51.950232,Dinheiro,Filial A
+475,Diego,omega 3,black skull,12128.0,2.0,2025-06-19 18:14:51.950245,Não informado,Loja 2
+476,Ana,albumina,growth supplements,6663.0,2.0,2024-11-04 18:14:51.950257,Não informado,Loja 2
+477,Bruna,whey protein,integralmedica,8482.0,3.0,2024-12-19 18:14:51.950269,Pix,Loja 1
+478,Rafael,bcaa,universal,19579.0,1.0,2025-08-09 18:14:51.950281,Cartão,Filial A
+479,Bruna,multivitaminico,universal,12578.0,1.0,2025-04-24 18:14:51.950293,Cartao,Loja 2
+480,Lucas,barra proteica,universal,16751.0,2.0,2025-09-11 18:14:51.950300,Não informado,Filial A
+481,Diego,pre-treino,probiotica,6904.0,3.0,2025-05-05 18:14:51.950307,Pix,Não informado
+482,Patrícia,omega 3,midway,16221.0,2.0,2025-04-14 18:14:51.950315,Não informado,Filial A
+483,Juliana,omega 3,max titanium,13822.0,1.0,2025-07-21 18:14:51.950322,Não informado,Loja 2
+484,Gabriela,barra proteica,max titanium,15582.0,3.0,2025-08-10 18:14:51.950331,Dinheiro,Não informado
+485,Diego,bcaa,bodyaction,5594.0,2.0,2024-12-29 18:14:51.950343,Cartão,Loja 2
+486,Lucas,multivitaminico,atlhetica nutrition,20899.0,2.0,2025-08-07 18:14:51.950356,Não informado,Loja 1
+487,Rafael,albumina,universal,6789.0,1.0,2025-02-04 18:14:51.950371,Cartão,Filial A
+489,Carlos,pre-treino,growth supplements,7021.0,3.0,2025-04-15 18:14:51.950397,Dinheiro,Filial A
+490,João,multivitaminico,atlhetica nutrition,9113.0,2.0,2025-08-20 18:14:51.950414,Pix,Não informado
+492,Gabriela,pre-treino,universal,8719.0,1.0,2025-03-19 18:14:51.950429,Cartao,Loja 1
+493,Gabriela,bcaa,optimum nutrition,15894.0,2.0,32/13/2023,Dinheiro,Filial A
+494,Mariana,omega 3,black skull,5699.0,2.0,2025-04-17 18:14:51.950444,Dinheiro,Filial A
+495,Fernanda,glutamina,atlhetica nutrition,15937.0,1.0,2025-05-17 18:14:51.950453,Cartao,Loja 2
+496,Bruna,bcaa,max titanium,7321.0,3.0,2025-06-13 18:14:51.950461,Não informado,Não informado
+497,Lucas,whey protein,midway,8474.0,3.0,2024-11-19 18:14:51.950469,Pix,Filial A
+498,Juliana,albumina,atlhetica nutrition,14819.0,1.0,2024-11-05 18:14:51.950476,Não informado,Loja 1
+499,Juliana,creatina,black skull,11101.0,1.0,2025-01-13 18:14:51.950484,Não informado,Não informado
+500,Diego,albumina,probiotica,5278.0,1.0,32/13/2023,Cartão,Filial A
+501,João,omega 3,growth supplements,1029.0,2.0,2025-05-18 18:14:51.950499,Dinheiro,Loja 2
+502,Camila,creatina,atlhetica nutrition,1059.0,2.0,2024-10-11 18:14:51.950507,Pix,Loja 1
+503,Lucas,pre-treino,probiotica,14654.0,2.0,2024-11-09 18:14:51.950514,Dinheiro,Filial A
+504,Fernanda,multivitaminico,bodyaction,22311.0,2.0,2025-03-22 18:14:51.950522,Cartao,Filial A
+506,Diego,whey protein,integralmedica,5636.0,2.0,2025-03-01 18:14:51.950538,Cartão,Filial A
+507,João,hipercalorico,growth supplements,6199.0,1.0,2025-09-16 18:14:51.950545,Dinheiro,Não informado
+508,Carlos,pre-treino,optimum nutrition,2126.0,2.0,2025-08-22 18:14:51.950552,Cartao,Loja 2
+509,Mariana,creatina,atlhetica nutrition,1315.0,2.0,2024-12-23 18:14:51.950559,Cartão,Não informado
+510,Rodrigo,whey protein,universal,20192.0,2.0,2025-06-27 18:14:51.950567,Cartão,Não informado
+511,Ana,bcaa,midway,23277.0,2.0,2025-05-13 18:14:51.950576,Cartao,Não informado
+513,Gabriela,bcaa,atlhetica nutrition,7628.0,3.0,2024-12-29 18:14:51.950600,Cartão,Loja 2
+514,Juliana,hipercalorico,black skull,10106.0,2.0,2025-07-27 18:14:51.950608,Cartao,Loja 1
+515,Camila,whey protein,optimum nutrition,21417.0,2.0,2024-12-14 18:14:51.950615,Cartão,Não informado
+516,Patrícia,barra proteica,universal,19522.0,2.0,2025-03-12 18:14:51.950623,Dinheiro,Loja 2
+517,Juliana,albumina,black skull,5781.0,2.0,2025-04-19 18:14:51.950631,Dinheiro,Loja 2
+518,Paulo,whey protein,probiotica,7968.0,1.0,2025-06-15 18:14:51.950638,Cartão,Loja 1
+519,Ana,whey protein,black skull,16875.0,2.0,2025-01-06 18:14:51.950645,Não informado,Loja 1
+520,Carlos,glutamina,growth supplements,16354.0,2.0,2025-07-20 18:14:51.950652,Dinheiro,Não informado
+521,Paulo,barra proteica,midway,12764.0,3.0,2024-12-25 18:14:51.950659,Cartão,Não informado
+522,Diego,glutamina,growth supplements,15301.0,1.0,2025-08-11 18:14:51.950668,Dinheiro,Não informado
+523,Carlos,creatina,max titanium,10183.0,3.0,2025-07-15 18:14:51.950675,Dinheiro,Filial A
+524,Juliana,whey protein,probiotica,12501.0,3.0,2024-12-06 18:14:51.950683,Pix,Não informado
+525,Bruna,multivitaminico,growth supplements,5321.0,1.0,2024-10-12 18:14:51.950690,Dinheiro,Loja 2
+526,Fernanda,multivitaminico,growth supplements,15618.0,2.0,2025-05-18 18:14:51.950697,Dinheiro,Não informado
+527,João,albumina,black skull,14089.0,2.0,2024-11-16 18:14:51.950704,Não informado,Loja 2
+528,Fernanda,albumina,universal,24491.0,2.0,2024-10-24 18:14:51.950711,Cartao,Loja 1
+529,Camila,whey protein,probiotica,6705.0,2.0,32/13/2023,Dinheiro,Loja 2
+530,Camila,bcaa,universal,23089.0,1.0,2025-01-18 18:14:51.950726,Cartao,Filial A
+531,João,glutamina,black skull,13379.0,2.0,2025-09-17 18:14:51.950734,Cartão,Filial A
+532,João,whey protein,probiotica,10189.0,1.0,2025-01-21 18:14:51.950742,Não informado,Loja 2
+533,Mariana,albumina,integralmedica,14061.0,2.0,2024-10-04 18:14:51.950749,Pix,Não informado
+534,Mariana,bcaa,midway,15916.0,3.0,2025-01-30 18:14:51.950756,Cartão,Loja 2
+535,Lucas,whey protein,growth supplements,11066.0,2.0,2025-07-27 18:14:51.950763,Pix,Loja 2
+536,Patrícia,whey protein,universal,11726.0,3.0,2025-07-08 18:14:51.950771,Não informado,Loja 2
+537,Ana,hipercalorico,black skull,18412.0,1.0,2025-01-01 18:14:51.950778,Dinheiro,Loja 1
+538,Rodrigo,hipercalorico,midway,21126.0,3.0,2024-12-03 18:14:51.950787,Não informado,Loja 1
+539,Bruna,hipercalorico,atlhetica nutrition,8635.0,3.0,2025-06-21 18:14:51.950802,Pix,Loja 1
+541,Ana,whey protein,probiotica,17458.0,2.0,2025-08-15 18:14:51.950825,Cartão,Loja 1
+542,João,glutamina,max titanium,6978.0,2.0,2025-09-06 18:14:51.950833,Cartão,Não informado
+543,Camila,bcaa,midway,10167.0,2.0,2025-01-04 18:14:51.950840,Pix,Loja 1
+544,Gabriela,creatina,atlhetica nutrition,5453.0,2.0,2025-01-05 18:14:51.950848,Cartao,Loja 2
+545,Juliana,multivitaminico,probiotica,555.0,2.0,2025-07-12 18:14:51.950855,Dinheiro,Não informado
+546,Patrícia,multivitaminico,probiotica,22566.0,1.0,2025-06-28 18:14:51.950863,Não informado,Loja 1
+547,Gabriela,omega 3,bodyaction,22363.0,2.0,2025-03-11 18:14:51.950871,Dinheiro,Loja 1
+548,Bruna,barra proteica,midway,14118.0,2.0,2025-02-15 18:14:51.950879,Pix,Loja 1
+549,Bruna,barra proteica,atlhetica nutrition,6789.0,2.0,2025-04-30 18:14:51.950888,Cartao,Loja 1
+550,Ana,multivitaminico,atlhetica nutrition,15454.0,3.0,2025-06-13 18:14:51.950896,Cartão,Loja 2
+552,Mariana,creatina,optimum nutrition,24783.0,2.0,2025-06-03 18:14:51.950911,Não informado,Filial A
+553,João,glutamina,atlhetica nutrition,23242.0,2.0,2025-01-21 18:14:51.950918,Não informado,Não informado
+554,Rodrigo,creatina,atlhetica nutrition,7736.0,2.0,2025-04-14 18:14:51.950925,Dinheiro,Loja 2
+555,Lucas,albumina,max titanium,23778.0,2.0,2025-07-09 18:14:51.950933,Cartao,Loja 1
+556,Mariana,glutamina,atlhetica nutrition,7827.0,1.0,2025-02-06 18:14:51.950940,Não informado,Não informado
+557,Carlos,albumina,optimum nutrition,18292.0,2.0,2025-04-20 18:14:51.950947,Dinheiro,Loja 1
+558,Juliana,bcaa,max titanium,1418.0,2.0,2024-12-15 18:14:51.950954,Pix,Não informado
+559,Gabriela,omega 3,optimum nutrition,5914.0,1.0,2025-02-13 18:14:51.950961,Cartao,Loja 2
+560,Mariana,multivitaminico,probiotica,23417.0,3.0,2024-11-24 18:14:51.950968,Não informado,Não informado
+561,Paulo,omega 3,universal,1534.0,2.0,2025-07-01 18:14:51.950977,Pix,Filial A
+562,Juliana,pre-treino,growth supplements,7896.0,1.0,2025-04-15 18:14:51.950984,Cartao,Não informado
+563,Patrícia,whey protein,atlhetica nutrition,16908.0,3.0,2025-05-22 18:14:51.950991,Cartão,Loja 1
+564,João,omega 3,optimum nutrition,14109.0,2.0,2025-07-01 18:14:51.950998,Dinheiro,Não informado
+565,Carlos,creatina,atlhetica nutrition,24374.0,3.0,2025-07-11 18:14:51.951005,Não informado,Filial A
+566,Carlos,glutamina,midway,7071.0,2.0,2024-12-04 18:14:51.951012,Dinheiro,Loja 2
+568,Rodrigo,creatina,growth supplements,23477.0,3.0,32/13/2023,Cartão,Filial A
+569,Lucas,pre-treino,optimum nutrition,9478.0,2.0,2024-12-15 18:14:51.951034,Cartao,Não informado
+570,João,omega 3,midway,10202.0,3.0,2025-08-05 18:14:51.951042,Dinheiro,Loja 2
+571,Mariana,multivitaminico,optimum nutrition,16452.0,1.0,2025-04-30 18:14:51.951049,Não informado,Não informado
+572,Ana,bcaa,optimum nutrition,2226.0,2.0,2024-12-02 18:14:51.951056,Não informado,Filial A
+573,Ana,multivitaminico,bodyaction,14903.0,1.0,32/13/2023,Cartão,Loja 1
+574,Lucas,bcaa,max titanium,22642.0,2.0,2025-05-20 18:14:51.951071,Cartão,Loja 2
+575,Mariana,bcaa,probiotica,6345.0,3.0,2025-04-06 18:14:51.951082,Cartão,Loja 1
+576,Lucas,pre-treino,growth supplements,16088.0,2.0,2024-11-14 18:14:51.951095,Dinheiro,Loja 2
+577,Camila,bcaa,integralmedica,5533.0,2.0,2025-07-29 18:14:51.951106,Pix,Filial A
+578,Carlos,bcaa,atlhetica nutrition,17235.0,1.0,2025-07-18 18:14:51.951120,Cartao,Não informado
+579,João,creatina,atlhetica,8645.0,1.0,2024-12-14 18:14:51.951130,Cartao,Filial A
+580,Lucas,creatina,optimum nutrition,9642.0,3.0,2025-01-30 18:14:51.951138,Não informado,Não informado
+581,Patrícia,hipercalorico,growth supplements,20329.0,2.0,2024-10-27 18:14:51.951145,Não informado,Filial A
+582,Rafael,bcaa,max titanium,12093.0,2.0,2025-08-09 18:14:51.951153,Cartão,Filial A
+583,João,whey protein,midway,24476.0,2.0,2025-07-13 18:14:51.951161,Não informado,Loja 2
+584,Paulo,glutamina,bodyaction,24383.0,2.0,2025-09-08 18:14:51.951168,Cartao,Loja 2
+585,João,pre-treino,bodyaction,23855.0,3.0,2025-02-20 18:14:51.951175,Não informado,Filial A
+586,Gabriela,omega 3,bodyaction,24453.0,2.0,2025-07-22 18:14:51.951183,Dinheiro,Loja 1
+587,Paulo,omega 3,midway,22245.0,3.0,2025-08-19 18:14:51.951190,Cartao,Loja 2
+588,Fernanda,bcaa,growth supplements,20916.0,3.0,2025-02-13 18:14:51.951198,Cartao,Loja 2
+589,Lucas,glutamina,max titanium,23441.0,2.0,32/13/2023,Cartão,Não informado
+591,Carlos,multivitaminico,growth supplements,20205.0,2.0,2024-12-28 18:14:51.951220,Dinheiro,Loja 2
+593,Bruna,creatina,growth supplements,10628.0,3.0,32/13/2023,Pix,Loja 2
+594,Diego,bcaa,optimum nutrition,18466.0,2.0,2025-03-03 18:14:51.951495,Não informado,Filial A
+595,Patrícia,creatina,probiotica,21343.0,2.0,2025-06-30 18:14:51.951520,Cartao,Filial A
+596,Diego,hipercalorico,universal,10846.0,2.0,2025-05-10 18:14:51.951529,Cartão,Não informado
+597,Rafael,albumina,growth supplements,1731.0,2.0,2025-09-08 18:14:51.951537,Pix,Loja 2
+598,Diego,glutamina,optimum nutrition,11705.0,3.0,2025-02-12 18:14:51.951545,Cartão,Loja 2
+599,Rafael,glutamina,probiotica,16356.0,2.0,2025-01-08 18:14:51.951553,Pix,Loja 1
+601,Juliana,barra proteica,growth supplements,10237.0,2.0,2025-08-12 18:14:51.951568,Cartao,Filial A
+602,Patrícia,pre-treino,universal,2426.0,2.0,2025-02-02 18:14:51.951576,Cartao,Loja 2
+603,Bruna,omega 3,max titanium,15389.0,1.0,2025-08-30 18:14:51.951585,Cartao,Loja 2
+604,Lucas,creatina,atlhetica nutrition,16242.0,3.0,2025-03-03 18:14:51.951595,Cartao,Loja 1
+605,Rafael,whey protein,black skull,5541.0,2.0,2025-09-18 18:14:51.951605,Cartao,Loja 1
+606,Fernanda,bcaa,universal,10624.0,2.0,2025-01-10 18:14:51.951612,Não informado,Não informado
+607,Rafael,pre-treino,midway,9105.0,2.0,2024-10-08 18:14:51.951620,Não informado,Não informado
+608,Bruna,whey protein,atlhetica nutrition,1642.0,2.0,2025-08-30 18:14:51.951628,Não informado,Não informado
+609,Juliana,creatina,optimum nutrition,6224.0,1.0,2025-01-30 18:14:51.951637,Não informado,Loja 2
+610,Juliana,omega 3,midway,16237.0,2.0,2025-06-02 18:14:51.951644,Cartao,Loja 1
+611,Fernanda,hipercalorico,black skull,9125.0,2.0,2025-08-16 18:14:51.951652,Dinheiro,Filial A
+612,Patrícia,barra proteica,atlhetica nutrition,5536.0,3.0,2024-12-28 18:14:51.951660,Cartão,Filial A
+613,Patrícia,barra proteica,black skull,10559.0,2.0,2024-10-09 18:14:51.951674,Cartão,Não informado
+614,Paulo,omega 3,growth supplements,18266.0,1.0,2025-08-08 18:14:51.951688,Pix,Loja 2
+616,Fernanda,omega 3,max titanium,17013.0,3.0,2025-04-29 18:14:51.951714,Pix,Loja 1
+617,Gabriela,whey protein,midway,17937.0,2.0,2025-02-27 18:14:51.951724,Cartao,Loja 1
+618,Paulo,barra proteica,max titanium,5311.0,1.0,2025-05-30 18:14:51.951737,Cartao,Loja 1
+619,Gabriela,bcaa,black skull,1263.0,3.0,2025-01-05 18:14:51.951749,Cartao,Loja 1
+620,Carlos,bcaa,integralmedica,13156.0,2.0,2025-07-12 18:14:51.951756,Cartao,Filial A
+621,João,whey protein,midway,6176.0,2.0,2025-09-29 18:14:51.951764,Pix,Loja 2
+622,Bruna,albumina,black skull,13498.0,2.0,2024-12-31 18:14:51.951771,Pix,Filial A
+623,Gabriela,whey protein,black skull,7377.0,2.0,2025-05-25 18:14:51.951781,Pix,Não informado
+624,Bruna,bcaa,probiotica,17086.0,3.0,2024-12-04 18:14:51.951793,Pix,Filial A
+625,Lucas,multivitaminico,integralmedica,17097.0,2.0,2024-12-15 18:14:51.951804,Cartão,Não informado
+626,Bruna,hipercalorico,midway,12539.0,2.0,2024-12-02 18:14:51.951814,Não informado,Loja 2
+627,João,albumina,universal,17218.0,1.0,2025-04-28 18:14:51.951821,Pix,Loja 2
+628,Ana,omega 3,midway,15558.0,1.0,2025-07-12 18:14:51.951828,Cartao,Loja 1
+629,Ana,whey protein,growth supplements,12978.0,1.0,2025-04-26 18:14:51.951836,Dinheiro,Loja 1
+631,Gabriela,albumina,integralmedica,10937.0,2.0,2025-09-01 18:14:51.951852,Dinheiro,Filial A
+632,Rodrigo,pre-treino,universal,23866.0,2.0,2024-12-12 18:14:51.951860,Não informado,Loja 1
+633,Gabriela,albumina,growth supplements,23705.0,1.0,2025-01-03 18:14:51.951868,Pix,Não informado
+635,Carlos,whey protein,probiotica,11992.0,2.0,2024-12-09 18:14:51.951883,Dinheiro,Loja 1
+636,Mariana,albumina,midway,14686.0,2.0,2025-04-30 18:14:51.951890,Pix,Filial A
+638,Bruna,albumina,max titanium,18761.0,1.0,2025-01-25 18:14:51.951911,Dinheiro,Filial A
+639,Carlos,glutamina,black skull,1208.0,1.0,2025-08-12 18:14:51.951924,Cartao,Filial A
+640,Patrícia,barra proteica,midway,14838.0,2.0,2025-09-24 18:14:51.951933,Cartão,Filial A
+641,Rafael,glutamina,growth supplements,19237.0,2.0,32/13/2023,Dinheiro,Não informado
+642,Bruna,bcaa,growth supplements,16094.0,1.0,2024-10-27 18:14:51.951949,Não informado,Loja 1
+643,Mariana,hipercalorico,atlhetica nutrition,13747.0,2.0,2025-04-07 18:14:51.951956,Dinheiro,Loja 2
+644,Ana,pre-treino,black skull,6068.0,1.0,2025-01-14 18:14:51.951963,Não informado,Não informado
+645,Ana,barra proteica,max titanium,19458.0,3.0,2025-06-08 18:14:51.951970,Dinheiro,Loja 2
+646,Juliana,hipercalorico,bodyaction,826.0,1.0,2025-08-03 18:14:51.951980,Cartao,Loja 1
+647,Patrícia,multivitaminico,integralmedica,14408.0,3.0,2025-03-27 18:14:51.951994,Pix,Não informado
+648,Paulo,whey protein,integralmedica,20014.0,3.0,2025-05-28 18:14:51.952007,Cartao,Não informado
+649,Juliana,hipercalorico,universal,12519.0,1.0,2025-07-21 18:14:51.952021,Cartão,Filial A
+650,Ana,bcaa,optimum nutrition,5968.0,2.0,32/13/2023,Cartao,Loja 2
+651,Bruna,whey protein,bodyaction,1032.0,1.0,2025-09-24 18:14:51.952038,Não informado,Loja 1
+652,Lucas,creatina,probiotica,17166.0,2.0,2025-03-24 18:14:51.952046,Não informado,Filial A
+653,João,creatina,universal,586.0,2.0,2025-05-01 18:14:51.952054,Pix,Filial A
+654,Gabriela,barra proteica,black skull,10706.0,1.0,32/13/2023,Não informado,Loja 1
+655,Paulo,omega 3,atlhetica nutrition,1066.0,2.0,2025-07-06 18:14:51.952069,Pix,Loja 2
+656,Carlos,multivitaminico,universal,7051.0,2.0,2025-09-14 18:14:51.952077,Pix,Não informado
+657,Rodrigo,bcaa,universal,6258.0,2.0,2025-03-22 18:14:51.952084,Cartão,Loja 1
+658,Diego,pre-treino,max titanium,6079.0,3.0,2025-07-25 18:14:51.952092,Pix,Loja 1
+659,João,pre-treino,midway,19638.0,2.0,2025-04-19 18:14:51.952103,Cartao,Loja 1
+660,Rafael,multivitaminico,max titanium,1563.0,3.0,2025-03-06 18:14:51.952131,Cartao,Filial A
+661,Bruna,creatina,atlhetica nutrition,16191.0,3.0,2024-10-13 18:14:51.952139,Dinheiro,Loja 2
+662,Paulo,multivitaminico,max titanium,17848.0,3.0,2025-02-20 18:14:51.952147,Dinheiro,Loja 2
+663,Rodrigo,bcaa,optimum nutrition,24966.0,2.0,2024-12-16 18:14:51.952155,Pix,Loja 2
+664,Juliana,bcaa,optimum nutrition,10166.0,2.0,2025-06-07 18:14:51.952162,Pix,Loja 2
+665,Ana,bcaa,midway,13466.0,2.0,2025-01-08 18:14:51.952170,Dinheiro,Loja 2
+666,Patrícia,multivitaminico,bodyaction,14665.0,3.0,2025-05-15 18:14:51.952178,Dinheiro,Não informado
+667,Ana,multivitaminico,midway,7486.0,3.0,2025-05-27 18:14:51.952185,Dinheiro,Loja 2
+668,Juliana,hipercalorico,integralmedica,9367.0,1.0,2025-03-10 18:14:51.952193,Pix,Não informado
+669,Ana,multivitaminico,growth supplements,11264.0,2.0,2024-11-11 18:14:51.952201,Cartão,Não informado
+670,Juliana,glutamina,optimum nutrition,14465.0,2.0,2025-02-09 18:14:51.952210,Pix,Loja 1
+672,Lucas,multivitaminico,midway,16741.0,3.0,2024-11-27 18:14:51.952225,Pix,Não informado
+673,Ana,barra proteica,atlhetica nutrition,18237.0,2.0,2025-05-01 18:14:51.952233,Dinheiro,Loja 2
+674,Lucas,glutamina,max titanium,2261.0,2.0,2025-08-07 18:14:51.952241,Pix,Filial A
+675,João,glutamina,integralmedica,23384.0,3.0,2025-01-18 18:14:51.952249,Dinheiro,Filial A
+676,Bruna,multivitaminico,max titanium,2318.0,2.0,2025-08-31 18:14:51.952257,Não informado,Filial A
+677,Carlos,hipercalorico,max titanium,16511.0,3.0,32/13/2023,Pix,Não informado
+678,Gabriela,multivitaminico,universal,5074.0,2.0,2025-06-18 18:14:51.952272,Cartão,Loja 1
+679,Rodrigo,omega 3,universal,13374.0,2.0,2024-10-14 18:14:51.952280,Pix,Filial A
+680,Diego,omega 3,atlhetica nutrition,8443.0,1.0,2025-09-03 18:14:51.952288,Cartao,Filial A
+681,Fernanda,hipercalorico,black skull,12058.0,3.0,2025-04-28 18:14:51.952295,Não informado,Não informado
+682,Camila,glutamina,probiotica,13516.0,3.0,2025-02-01 18:14:51.952303,Cartão,Não informado
+683,Ana,pre-treino,midway,9243.0,2.0,2025-09-06 18:14:51.952310,Pix,Loja 1
+684,Fernanda,barra proteica,midway,10382.0,2.0,2024-11-07 18:14:51.952317,Não informado,Não informado
+685,Lucas,multivitaminico,midway,24801.0,3.0,2025-03-14 18:14:51.952327,Não informado,Loja 1
+686,Patrícia,albumina,atlhetica nutrition,10983.0,3.0,2025-01-17 18:14:51.952339,Dinheiro,Filial A
+687,Gabriela,whey protein,bodyaction,8372.0,1.0,2025-06-02 18:14:51.952353,Pix,Loja 2
+688,Rafael,omega 3,growth supplements,9547.0,2.0,2025-01-31 18:14:51.952367,Cartao,Não informado
+689,Rafael,barra proteica,black skull,24869.0,2.0,2025-09-28 18:14:51.952376,Dinheiro,Filial A
+690,Juliana,omega 3,black skull,20329.0,1.0,2024-11-04 18:14:51.952383,Não informado,Não informado
+691,Paulo,barra proteica,universal,6973.0,1.0,2025-03-17 18:14:51.952392,Não informado,Loja 2
+692,Gabriela,creatina,bodyaction,15818.0,2.0,2025-03-28 18:14:51.952400,Não informado,Filial A
+693,Bruna,barra proteica,universal,7888.0,1.0,2025-07-14 18:14:51.952407,Dinheiro,Não informado
+694,Gabriela,barra proteica,universal,15843.0,2.0,2024-12-21 18:14:51.952415,Cartao,Não informado
+695,Lucas,albumina,optimum nutrition,15497.0,1.0,2025-02-10 18:14:51.952422,Cartao,Loja 1
+696,Rafael,barra proteica,growth supplements,1717.0,2.0,2024-12-22 18:14:51.952429,Pix,Não informado
+697,Bruna,pre-treino,growth supplements,16874.0,1.0,2024-11-10 18:14:51.952440,Cartão,Loja 1
+698,Mariana,barra proteica,universal,2034.0,2.0,32/13/2023,Cartao,Não informado
+699,Paulo,barra proteica,optimum nutrition,1679.0,2.0,2025-06-07 18:14:51.952463,Não informado,Não informado
+700,Gabriela,glutamina,growth supplements,11558.0,2.0,2025-06-24 18:14:51.952471,Cartao,Loja 1
+701,Juliana,multivitaminico,integralmedica,7003.0,3.0,2025-02-16 18:14:51.952478,Cartão,Filial A
+702,Mariana,creatina,probiotica,5894.0,2.0,2025-08-07 18:14:51.952486,Pix,Loja 1
+703,Patrícia,multivitaminico,max titanium,20866.0,2.0,2025-08-02 18:14:51.952493,Cartao,Loja 1
+704,Paulo,whey protein,optimum nutrition,7842.0,3.0,2025-03-31 18:14:51.952500,Pix,Filial A
+705,Bruna,multivitaminico,probiotica,24076.0,2.0,2025-06-10 18:14:51.952507,Não informado,Filial A
+706,Diego,pre-treino,probiotica,12321.0,2.0,2024-10-25 18:14:51.952515,Cartão,Não informado
+707,Fernanda,pre-treino,max titanium,11086.0,2.0,2025-07-02 18:14:51.952523,Cartao,Filial A
+708,Carlos,omega 3,bodyaction,23935.0,2.0,2025-01-31 18:14:51.952530,Cartao,Loja 2
+709,Paulo,creatina,atlhetica nutrition,14741.0,1.0,2025-02-24 18:14:51.952538,Cartão,Filial A
+710,Ana,bcaa,max titanium,23856.0,2.0,2025-04-29 18:14:51.952545,Cartao,Não informado
+711,Paulo,whey protein,bodyaction,5517.0,2.0,2024-12-29 18:14:51.952553,Dinheiro,Loja 2
+712,Juliana,whey protein,atlhetica nutrition,17916.0,1.0,2024-12-18 18:14:51.952561,Cartao,Não informado
+713,Diego,multivitaminico,universal,24948.0,3.0,2025-07-02 18:14:51.952569,Cartão,Loja 2
+714,Juliana,bcaa,probiotica,22993.0,2.0,2024-12-20 18:14:51.952576,Cartao,Não informado
+715,Rafael,barra proteica,optimum nutrition,10522.0,1.0,2024-11-18 18:14:51.952583,Dinheiro,Filial A
+716,Carlos,multivitaminico,atlhetica nutrition,12538.0,2.0,2025-01-22 18:14:51.952591,Cartao,Loja 2
+717,Carlos,barra proteica,universal,20159.0,2.0,2025-03-21 18:14:51.952598,Pix,Loja 1
+718,Patrícia,barra proteica,bodyaction,1169.0,2.0,2025-05-14 18:14:51.952605,Pix,Não informado
+719,Diego,bcaa,probiotica,24134.0,3.0,2025-03-20 18:14:51.952613,Cartão,Filial A
+720,Gabriela,multivitaminico,integralmedica,16767.0,3.0,2025-06-12 18:14:51.952620,Cartão,Filial A
+721,Ana,barra proteica,optimum nutrition,6035.0,1.0,2025-08-30 18:14:51.952628,Não informado,Não informado
+722,João,creatina,atlhetica nutrition,14628.0,1.0,2025-01-24 18:14:51.952635,Cartão,Não informado
+723,Carlos,whey protein,bodyaction,14083.0,1.0,2025-07-18 18:14:51.952642,Não informado,Loja 2
+724,João,creatina,probiotica,6085.0,3.0,2024-11-02 18:14:51.952651,Pix,Loja 1
+725,Gabriela,albumina,black skull,5546.0,2.0,2025-04-21 18:14:51.952658,Pix,Loja 2
+726,Ana,creatina,probiotica,7714.0,2.0,2025-04-19 18:14:51.952666,Não informado,Loja 2
+727,Mariana,bcaa,growth supplements,5927.0,3.0,2024-12-30 18:14:51.952673,Dinheiro,Loja 1
+728,João,pre-treino,bodyaction,8166.0,2.0,2024-10-17 18:14:51.952681,Dinheiro,Loja 2
+729,Patrícia,bcaa,black skull,10274.0,3.0,2025-07-02 18:14:51.952688,Não informado,Filial A
+730,João,hipercalorico,optimum nutrition,18237.0,2.0,2024-11-15 18:14:51.952696,Dinheiro,Filial A
+731,Bruna,creatina,universal,16254.0,2.0,2025-07-11 18:14:51.952704,Dinheiro,Loja 1
+732,Lucas,hipercalorico,optimum nutrition,2198.0,2.0,2025-05-14 18:14:51.952712,Cartao,Não informado
+733,Paulo,albumina,bodyaction,7546.0,3.0,2025-05-25 18:14:51.952720,Dinheiro,Não informado
+734,Diego,barra proteica,optimum nutrition,18957.0,2.0,2025-04-17 18:14:51.952728,Pix,Não informado
+735,Fernanda,albumina,midway,15768.0,2.0,2024-11-18 18:14:51.952736,Não informado,Loja 1
+736,Bruna,creatina,bodyaction,18116.0,2.0,32/13/2023,Dinheiro,Não informado
+737,Mariana,hipercalorico,growth supplements,2129.0,1.0,2024-12-19 18:14:51.952756,Cartao,Filial A
+738,Lucas,pre-treino,black skull,2066.0,3.0,2025-07-18 18:14:51.952770,Dinheiro,Não informado
+739,Rodrigo,glutamina,probiotica,16702.0,3.0,2025-09-24 18:14:51.952784,Não informado,Filial A
+740,Fernanda,creatina,universal,14203.0,1.0,2025-03-03 18:14:51.952791,Não informado,Loja 2
+741,João,albumina,max titanium,20467.0,2.0,2024-12-13 18:14:51.952799,Não informado,Loja 1
+742,Juliana,creatina,black skull,14641.0,3.0,2024-12-30 18:14:51.952806,Pix,Loja 1
+743,Rodrigo,barra proteica,max titanium,14872.0,2.0,2025-05-24 18:14:51.952814,Cartão,Loja 1
+744,Bruna,whey protein,midway,21968.0,1.0,2025-07-14 18:14:51.952821,Cartao,Não informado
+745,Camila,creatina,growth supplements,5791.0,2.0,2025-05-20 18:14:51.952829,Pix,Filial A
+746,Fernanda,glutamina,probiotica,14561.0,2.0,2024-12-01 18:14:51.952836,Não informado,Não informado
+747,Ana,creatina,max titanium,20654.0,1.0,2025-07-22 18:14:51.952843,Cartao,Loja 1
+748,Mariana,omega 3,black skull,22022.0,2.0,2024-10-08 18:14:51.952854,Não informado,Loja 2
+749,Bruna,multivitaminico,universal,9777.0,2.0,2024-11-07 18:14:51.952866,Não informado,Loja 1
+750,Gabriela,hipercalorico,black skull,10679.0,1.0,2025-04-11 18:14:51.952877,Cartão,Não informado
+751,Lucas,hipercalorico,max titanium,8344.0,2.0,2025-04-23 18:14:51.952887,Cartão,Loja 2
+752,Gabriela,albumina,max titanium,19096.0,3.0,2025-02-23 18:14:51.952898,Pix,Loja 2
+753,Ana,whey protein,atlhetica nutrition,13038.0,3.0,2025-07-17 18:14:51.952911,Dinheiro,Não informado
+754,Gabriela,creatina,integralmedica,1018.0,1.0,2025-08-18 18:14:51.952923,Pix,Loja 1
+755,Rodrigo,pre-treino,bodyaction,10214.0,1.0,32/13/2023,Cartao,Não informado
+756,Fernanda,barra proteica,max titanium,13153.0,1.0,2025-04-03 18:14:51.952952,Dinheiro,Loja 2
+758,Paulo,omega 3,max titanium,7309.0,3.0,2025-06-22 18:14:51.952977,Cartao,Loja 2
+759,Mariana,omega 3,growth supplements,19004.0,1.0,2024-11-27 18:14:51.952991,Não informado,Loja 2
+761,Camila,glutamina,optimum nutrition,5728.0,2.0,2025-09-18 18:14:51.953009,Pix,Não informado
+762,Camila,omega 3,probiotica,7918.0,2.0,2025-05-24 18:14:51.953020,Dinheiro,Não informado
+763,Lucas,barra proteica,bodyaction,12442.0,1.0,2024-12-25 18:14:51.953028,Dinheiro,Loja 1
+764,Rodrigo,hipercalorico,growth supplements,17155.0,2.0,2025-08-26 18:14:51.953035,Cartao,Filial A
+765,Bruna,multivitaminico,black skull,11367.0,2.0,2025-06-07 18:14:51.953042,Não informado,Loja 1
+767,Rodrigo,bcaa,growth supplements,7817.0,1.0,2025-09-13 18:14:51.953967,Cartao,Loja 2
+768,Patrícia,creatina,universal,14171.0,1.0,2025-03-17 18:14:51.953979,Cartao,Não informado
+769,Ana,bcaa,growth supplements,7888.0,3.0,2025-03-30 18:14:51.953991,Dinheiro,Loja 1
+770,Rafael,omega 3,universal,7796.0,1.0,2025-02-15 18:14:51.954004,Cartao,Filial A
+771,Mariana,barra proteica,black skull,8537.0,2.0,2025-03-06 18:14:51.954015,Dinheiro,Não informado
+772,Rodrigo,whey protein,atlhetica nutrition,9613.0,2.0,2024-12-31 18:14:51.954027,Pix,Loja 1
+773,Mariana,bcaa,midway,9233.0,2.0,2025-08-17 18:14:51.954041,Cartão,Loja 1
+774,Gabriela,whey protein,atlhetica nutrition,1181.0,2.0,2025-08-28 18:14:51.954054,Pix,Filial A
+775,Lucas,glutamina,midway,20878.0,2.0,2025-07-22 18:14:51.954073,Cartão,Não informado
+776,Gabriela,multivitaminico,max titanium,10759.0,2.0,2025-07-31 18:14:51.954081,Pix,Loja 2
+777,Gabriela,barra proteica,max titanium,13414.0,2.0,2025-07-01 18:14:51.954089,Cartao,Loja 1
+778,Mariana,whey protein,max titanium,6099.0,1.0,2025-07-12 18:14:51.954096,Cartão,Loja 1
+779,Bruna,multivitaminico,optimum nutrition,13552.0,2.0,2024-10-14 18:14:51.954104,Não informado,Filial A
+780,Lucas,bcaa,bodyaction,9413.0,2.0,2025-07-14 18:14:51.954111,Dinheiro,Loja 1
+781,Ana,whey protein,atlhetica nutrition,16292.0,1.0,2025-06-15 18:14:51.954119,Cartao,Filial A
+782,Lucas,omega 3,probiotica,19272.0,2.0,2024-10-15 18:14:51.954126,Pix,Loja 1
+783,Camila,albumina,integralmedica,22416.0,2.0,2024-10-06 18:14:51.954134,Pix,Loja 2
+784,Bruna,multivitaminico,atlhetica nutrition,10593.0,2.0,2025-01-22 18:14:51.954154,Pix,Não informado
+785,Rafael,hipercalorico,black skull,8195.0,3.0,2024-10-02 18:14:51.954162,Cartão,Loja 1
+786,Patrícia,hipercalorico,universal,12662.0,2.0,2024-10-20 18:14:51.954264,Cartao,Loja 2
+787,Juliana,multivitaminico,integralmedica,5436.0,3.0,2024-10-14 18:14:51.954274,Dinheiro,Loja 1
+788,Mariana,barra proteica,atlhetica nutrition,10854.0,1.0,2025-05-06 18:14:51.954282,Cartao,Não informado
+789,Rodrigo,bcaa,black skull,9604.0,3.0,2025-02-10 18:14:51.954290,Dinheiro,Loja 2
+790,João,multivitaminico,growth supplements,6281.0,2.0,2025-09-23 18:14:51.954299,Cartao,Loja 2
+792,Mariana,hipercalorico,bodyaction,21982.0,2.0,2024-10-11 18:14:51.954316,Cartao,Não informado
+793,Paulo,creatina,atlhetica nutrition,22813.0,1.0,2024-12-16 18:14:51.954324,Cartao,Filial A
+794,Lucas,whey protein,black skull,16279.0,2.0,2024-10-30 18:14:51.954331,Cartão,Loja 1
+795,Carlos,albumina,atlhetica nutrition,1917.0,2.0,2025-01-04 18:14:51.954339,Não informado,Loja 1
+796,Patrícia,glutamina,growth supplements,22872.0,3.0,2025-06-24 18:14:51.954347,Cartão,Filial A
+797,Fernanda,pre-treino,atlhetica nutrition,524.0,3.0,2025-03-18 18:14:51.954355,Cartão,Não informado
+798,Rodrigo,multivitaminico,midway,18141.0,2.0,2025-01-25 18:14:51.954364,Cartao,Loja 1
+799,Carlos,albumina,bodyaction,1440.0,2.0,2024-10-25 18:14:51.954372,Cartao,Loja 1
+800,Diego,whey protein,atlhetica nutrition,10112.0,2.0,2025-04-04 18:14:51.954379,Cartao,Loja 2
+801,Fernanda,albumina,probiotica,8262.0,2.0,2025-08-12 18:14:51.954387,Cartao,Filial A
+802,Fernanda,whey protein,black skull,2238.0,2.0,2025-09-26 18:14:51.954395,Não informado,Filial A
+803,João,bcaa,optimum nutrition,17947.0,2.0,2025-03-24 18:14:51.954403,Cartão,Loja 2
+804,Rafael,bcaa,black skull,15887.0,1.0,2024-12-29 18:14:51.954411,Cartao,Loja 2
+805,Camila,whey protein,probiotica,14676.0,1.0,2025-07-30 18:14:51.954418,Não informado,Filial A
+806,Mariana,albumina,bodyaction,623.0,2.0,32/13/2023,Dinheiro,Filial A
+807,Mariana,pre-treino,probiotica,18173.0,2.0,2025-02-01 18:14:51.954433,Não informado,Não informado
+808,Camila,creatina,optimum nutrition,11997.0,2.0,32/13/2023,Não informado,Não informado
+809,Fernanda,pre-treino,growth supplements,23723.0,2.0,2024-10-15 18:14:51.954449,Dinheiro,Não informado
+810,Lucas,pre-treino,max titanium,17475.0,2.0,2024-10-10 18:14:51.954456,Dinheiro,Não informado
+811,Ana,creatina,midway,19904.0,2.0,2024-10-02 18:14:51.954463,Dinheiro,Não informado
+812,Ana,whey protein,atlhetica nutrition,21894.0,2.0,2025-06-09 18:14:51.954470,Não informado,Loja 2
+813,Rafael,multivitaminico,max titanium,21364.0,2.0,2024-11-09 18:14:51.954477,Pix,Loja 2
+814,Juliana,bcaa,optimum nutrition,12297.0,2.0,2024-12-28 18:14:51.954485,Não informado,Loja 2
+815,Paulo,multivitaminico,growth supplements,18157.0,1.0,2025-08-16 18:14:51.954493,Cartao,Loja 1
+816,Rafael,creatina,atlhetica nutrition,7291.0,1.0,2024-11-03 18:14:51.954500,Dinheiro,Loja 2
+817,Rafael,hipercalorico,universal,21236.0,2.0,2025-09-10 18:14:51.954507,Não informado,Loja 2
+818,Carlos,omega 3,growth supplements,24344.0,2.0,2025-04-11 18:14:51.954515,Pix,Loja 1
+819,Rafael,omega 3,integralmedica,5987.0,2.0,2025-02-28 18:14:51.954522,Dinheiro,Não informado
+820,Bruna,bcaa,bodyaction,18488.0,2.0,2024-12-11 18:14:51.954596,Cartao,Filial A
+821,Juliana,multivitaminico,probiotica,5727.0,2.0,2024-10-19 18:14:51.954609,Dinheiro,Loja 1
+822,Rodrigo,barra proteica,midway,6893.0,3.0,2025-07-20 18:14:51.954729,Não informado,Loja 2
+823,Diego,hipercalorico,growth supplements,13543.0,2.0,2025-01-19 18:14:51.954753,Dinheiro,Loja 2
+824,Bruna,pre-treino,atlhetica nutrition,20519.0,2.0,2025-07-03 18:14:51.954768,Dinheiro,Não informado
+825,Bruna,hipercalorico,bodyaction,17872.0,3.0,2025-07-05 18:14:51.954777,Não informado,Loja 1
+826,Diego,glutamina,atlhetica nutrition,1745.0,3.0,2024-11-25 18:14:51.954784,Cartao,Filial A
+827,Ana,omega 3,atlhetica nutrition,23486.0,3.0,2025-07-28 18:14:51.954792,Cartão,Não informado
+828,Rafael,multivitaminico,max titanium,22259.0,1.0,2024-12-30 18:14:51.954800,Cartão,Loja 1
+830,Gabriela,multivitaminico,growth supplements,7034.0,1.0,2025-08-28 18:14:51.954816,Cartao,Loja 1
+831,Diego,glutamina,growth supplements,24909.0,2.0,2024-11-24 18:14:51.954823,Cartão,Loja 1
+833,Rafael,pre-treino,black skull,22683.0,3.0,2025-04-26 18:14:51.954840,Não informado,Filial A
+834,Camila,hipercalorico,black skull,2078.0,3.0,2025-06-09 18:14:51.954848,Cartão,Filial A
+835,Bruna,hipercalorico,universal,19951.0,3.0,2024-12-16 18:14:51.954856,Dinheiro,Filial A
+836,Gabriela,omega 3,universal,21597.0,1.0,2024-10-25 18:14:51.954865,Cartao,Filial A
+837,Fernanda,multivitaminico,midway,1317.0,3.0,2025-04-29 18:14:51.954880,Cartao,Filial A
+839,Diego,pre-treino,midway,13937.0,2.0,2024-12-01 18:14:51.954905,Pix,Loja 1
+840,João,omega 3,integralmedica,5769.0,1.0,2025-04-29 18:14:51.954919,Cartão,Loja 2
+841,Fernanda,creatina,max titanium,18676.0,2.0,2025-01-21 18:14:51.954928,Pix,Loja 2
+842,Carlos,creatina,atlhetica nutrition,13022.0,3.0,2025-07-15 18:14:51.954989,Cartao,Loja 2
+843,Juliana,albumina,atlhetica nutrition,18538.0,1.0,2025-05-20 18:14:51.955003,Cartao,Loja 1
+844,Juliana,barra proteica,midway,23038.0,3.0,2024-10-14 18:14:51.955012,Cartao,Loja 1
+845,Camila,hipercalorico,max titanium,12705.0,1.0,2024-10-23 18:14:51.955020,Cartao,Filial A
+846,Bruna,bcaa,max titanium,15514.0,2.0,2025-03-13 18:14:51.955027,Não informado,Loja 1
+847,Bruna,barra proteica,universal,17369.0,2.0,2025-01-20 18:14:51.955034,Pix,Filial A
+848,Ana,albumina,bodyaction,19078.0,1.0,2025-07-03 18:14:51.955042,Dinheiro,Filial A
+849,Juliana,pre-treino,bodyaction,22004.0,2.0,2025-08-31 18:14:51.955050,Não informado,Loja 2
+850,Bruna,glutamina,integralmedica,9926.0,3.0,2025-02-15 18:14:51.955057,Dinheiro,Loja 1
+852,Gabriela,bcaa,optimum nutrition,1316.0,2.0,2024-11-24 18:14:51.955071,Pix,Loja 1
+853,Camila,multivitaminico,max titanium,19873.0,2.0,2025-07-11 18:14:51.955079,Não informado,Loja 2
+854,Bruna,barra proteica,optimum nutrition,7278.0,2.0,32/13/2023,Pix,Filial A
+855,Rodrigo,barra proteica,max titanium,11356.0,1.0,2025-07-24 18:14:51.955094,Cartao,Loja 2
+856,Fernanda,multivitaminico,probiotica,6106.0,2.0,32/13/2023,Cartão,Filial A
+857,Ana,barra proteica,black skull,10952.0,2.0,2025-05-30 18:14:51.955109,Não informado,Loja 1
+858,Ana,creatina,integralmedica,11271.0,1.0,2025-08-09 18:14:51.955117,Dinheiro,Loja 2
+859,Ana,creatina,integralmedica,16003.0,2.0,2025-01-05 18:14:51.955124,Cartao,Loja 2
+860,Bruna,whey protein,max titanium,19766.0,3.0,2024-11-02 18:14:51.955132,Cartao,Loja 2
+861,Ana,whey protein,black skull,14478.0,2.0,2025-05-15 18:14:51.955140,Cartão,Filial A
+863,Lucas,multivitaminico,atlhetica nutrition,13556.0,1.0,2024-10-12 18:14:51.955159,Não informado,Não informado
+864,Juliana,bcaa,atlhetica nutrition,21584.0,2.0,2025-09-17 18:14:51.955167,Cartao,Loja 2
+865,Diego,creatina,bodyaction,8317.0,3.0,2024-10-23 18:14:51.955174,Cartão,Filial A
+866,Patrícia,hipercalorico,universal,1860.0,1.0,2024-10-14 18:14:51.955182,Cartão,Filial A
+867,Mariana,glutamina,universal,23462.0,2.0,2025-05-24 18:14:51.955189,Cartao,Não informado
+868,Lucas,omega 3,probiotica,506.0,2.0,2025-03-08 18:14:51.955197,Cartão,Filial A
+869,Lucas,bcaa,midway,6153.0,1.0,2025-09-07 18:14:51.955204,Cartão,Não informado
+870,Paulo,bcaa,optimum nutrition,7482.0,2.0,2025-08-02 18:14:51.955211,Não informado,Não informado
+871,Gabriela,whey protein,optimum nutrition,15413.0,3.0,2024-12-06 18:14:51.955218,Não informado,Loja 1
+872,Rafael,bcaa,optimum nutrition,20811.0,1.0,2024-12-20 18:14:51.955226,Cartão,Loja 1
+873,Bruna,creatina,atlhetica nutrition,9002.0,3.0,2025-04-02 18:14:51.955234,Dinheiro,Não informado
+874,Carlos,hipercalorico,probiotica,16479.0,1.0,2025-03-13 18:14:51.955244,Dinheiro,Loja 1
+876,Diego,barra proteica,midway,17041.0,2.0,2024-11-26 18:14:51.955259,Pix,Filial A
+877,Fernanda,albumina,universal,16954.0,1.0,2025-07-13 18:14:51.955279,Pix,Loja 2
+878,Lucas,bcaa,atlhetica nutrition,17004.0,1.0,2024-11-11 18:14:51.955287,Pix,Não informado
+879,Rodrigo,hipercalorico,max titanium,13116.0,2.0,2025-06-02 18:14:51.955294,Pix,Filial A
+880,Patrícia,creatina,bodyaction,9353.0,2.0,2024-11-27 18:14:51.955302,Pix,Loja 1
+881,Gabriela,barra proteica,atlhetica nutrition,17593.0,2.0,2024-11-21 18:14:51.955309,Dinheiro,Loja 1
+882,Diego,multivitaminico,atlhetica nutrition,13009.0,2.0,2024-11-15 18:14:51.955317,Cartao,Não informado
+883,Ana,multivitaminico,probiotica,8605.0,2.0,2025-05-14 18:14:51.955324,Não informado,Loja 2
+884,Juliana,whey protein,integralmedica,5288.0,2.0,2025-04-24 18:14:51.955331,Dinheiro,Filial A
+885,Juliana,omega 3,growth supplements,20079.0,2.0,2025-03-03 18:14:51.955339,Cartão,Loja 1
+886,Gabriela,omega 3,atlhetica nutrition,16519.0,2.0,2024-11-16 18:14:51.955347,Cartão,Loja 2
+887,Diego,whey protein,integralmedica,17669.0,2.0,2025-03-16 18:14:51.955353,Cartão,Loja 1
+888,Gabriela,pre-treino,black skull,5705.0,2.0,2024-09-30 18:14:51.955361,Não informado,Não informado
+889,Lucas,bcaa,probiotica,6857.0,2.0,2024-11-22 18:14:51.955369,Não informado,Loja 2
+890,Juliana,glutamina,integralmedica,15248.0,2.0,2025-04-29 18:14:51.955376,Não informado,Loja 2
+891,João,glutamina,bodyaction,5746.0,3.0,2025-07-02 18:14:51.955384,Não informado,Loja 2
+892,Bruna,barra proteica,atlhetica nutrition,21657.0,3.0,2024-11-22 18:14:51.955392,Cartao,Loja 1
+893,João,barra proteica,universal,2179.0,3.0,2025-02-07 18:14:51.955400,Não informado,Loja 2
+894,Ana,whey protein,atlhetica nutrition,9245.0,2.0,2024-10-23 18:14:51.955407,Cartao,Não informado
+895,Diego,barra proteica,optimum nutrition,22067.0,2.0,2024-12-04 18:14:51.955415,Pix,Não informado
+896,Camila,creatina,probiotica,19316.0,2.0,2025-01-27 18:14:51.955422,Cartao,Não informado
+897,Paulo,albumina,bodyaction,6918.0,2.0,2025-06-17 18:14:51.955430,Dinheiro,Filial A
+898,Lucas,hipercalorico,black skull,20631.0,2.0,2025-01-24 18:14:51.955438,Cartão,Loja 2
+899,Rodrigo,glutamina,universal,8356.0,3.0,2025-09-12 18:14:51.955445,Pix,Loja 1
+900,Rodrigo,pre-treino,optimum nutrition,21618.0,2.0,2025-05-25 18:14:51.955453,Pix,Loja 2
+901,Juliana,hipercalorico,universal,19402.0,2.0,2025-02-17 18:14:51.955460,Cartao,Filial A
+903,Camila,pre-treino,growth supplements,11081.0,3.0,2025-03-07 18:14:51.955474,Não informado,Não informado
+904,Paulo,pre-treino,integralmedica,6776.0,1.0,2025-02-12 18:14:51.955482,Cartão,Não informado
+905,Patrícia,glutamina,universal,990.0,1.0,2025-01-12 18:14:51.955489,Não informado,Não informado
+906,Rodrigo,multivitaminico,atlhetica nutrition,23819.0,2.0,2024-12-03 18:14:51.955498,Dinheiro,Não informado
+907,Paulo,multivitaminico,growth supplements,14315.0,3.0,32/13/2023,Cartao,Não informado
+908,Diego,albumina,atlhetica nutrition,14424.0,1.0,2024-11-15 18:14:51.955512,Cartão,Loja 1
+909,Lucas,glutamina,atlhetica nutrition,19897.0,3.0,2024-10-29 18:14:51.955520,Pix,Loja 2
+910,Rafael,bcaa,integralmedica,18671.0,1.0,2025-05-19 18:14:51.955527,Não informado,Loja 1
+911,Carlos,whey protein,midway,6556.0,2.0,2025-04-22 18:14:51.955535,Cartão,Loja 1
+912,Gabriela,albumina,optimum nutrition,11239.0,1.0,2025-01-11 18:14:51.955542,Cartao,Não informado
+913,Gabriela,whey protein,midway,21678.0,1.0,2025-03-23 18:14:51.955549,Pix,Não informado
+915,Rafael,glutamina,midway,10068.0,1.0,2024-12-31 18:14:51.955564,Cartão,Filial A
+916,Diego,glutamina,bodyaction,19813.0,3.0,2025-04-28 18:14:51.955572,Cartão,Loja 2
+917,Rafael,barra proteica,integralmedica,17903.0,2.0,2025-03-02 18:14:51.955580,Cartao,Não informado
+918,Patrícia,creatina,atlhetica,12107.0,2.0,2025-04-20 18:14:51.955588,Cartão,Filial A
+919,João,barra proteica,atlhetica nutrition,17046.0,1.0,2024-12-08 18:14:51.955595,Cartão,Loja 2
+920,Fernanda,hipercalorico,max titanium,9303.0,2.0,2025-04-23 18:14:51.955603,Não informado,Loja 1
+921,Fernanda,whey protein,bodyaction,10182.0,2.0,2025-04-23 18:14:51.955610,Cartão,Filial A
+922,Lucas,multivitaminico,growth supplements,6266.0,2.0,2025-05-01 18:14:51.955618,Cartão,Filial A
+923,Paulo,hipercalorico,atlhetica nutrition,6079.0,2.0,2025-08-30 18:14:51.955625,Pix,Loja 1
+924,Diego,multivitaminico,max titanium,13145.0,3.0,2025-04-19 18:14:51.955633,Cartao,Loja 2
+925,Paulo,glutamina,max titanium,1682.0,3.0,2025-04-08 18:14:51.955640,Cartao,Filial A
+926,Gabriela,creatina,max titanium,19964.0,1.0,2025-09-21 18:14:51.955648,Não informado,Loja 2
+927,Mariana,glutamina,universal,7519.0,2.0,2025-03-31 18:14:51.955657,Cartao,Loja 2
+928,Gabriela,hipercalorico,universal,1042.0,1.0,32/13/2023,Não informado,Loja 2
+929,Mariana,albumina,bodyaction,7915.0,2.0,2025-05-16 18:14:51.955672,Não informado,Não informado
+930,Paulo,bcaa,optimum nutrition,10905.0,1.0,2025-04-13 18:14:51.955679,Não informado,Loja 1
+931,Paulo,bcaa,universal,5574.0,3.0,2025-09-23 18:14:51.955686,Pix,Filial A
+932,Camila,multivitaminico,universal,1936.0,3.0,2025-02-18 18:14:51.955694,Pix,Loja 2
+933,Ana,creatina,atlhetica nutrition,14843.0,2.0,2025-04-05 18:14:51.955702,Não informado,Loja 2
+934,Carlos,pre-treino,universal,16832.0,2.0,2024-12-19 18:14:51.955709,Pix,Não informado
+935,Rodrigo,barra proteica,max titanium,5334.0,3.0,2025-01-06 18:14:51.955717,Pix,Loja 2
+936,Fernanda,bcaa,black skull,14192.0,2.0,2025-03-28 18:14:51.955723,Cartao,Loja 2
+937,Fernanda,pre-treino,universal,11628.0,2.0,32/13/2023,Não informado,Filial A
+938,Rodrigo,omega 3,bodyaction,1260.0,2.0,2025-03-25 18:14:51.955738,Não informado,Loja 2
+939,Rodrigo,bcaa,bodyaction,9367.0,2.0,2025-01-11 18:14:51.955745,Cartao,Filial A
+940,Gabriela,hipercalorico,optimum nutrition,11479.0,3.0,2025-05-09 18:14:51.955752,Não informado,Não informado
+941,Rafael,bcaa,probiotica,18674.0,2.0,2025-01-15 18:14:51.955760,Cartao,Filial A
+942,Fernanda,multivitaminico,max titanium,18678.0,2.0,2025-04-17 18:14:51.955767,Cartão,Não informado
+943,Bruna,glutamina,universal,20573.0,2.0,2025-02-16 18:14:51.955775,Cartao,Loja 2
+944,Camila,whey protein,probiotica,21701.0,1.0,2025-08-17 18:14:51.955782,Pix,Não informado
+945,Gabriela,bcaa,integralmedica,9299.0,2.0,2025-03-18 18:14:51.955789,Cartão,Filial A
+946,Bruna,whey protein,bodyaction,8931.0,2.0,2025-04-12 18:14:51.955802,Cartao,Loja 2
+947,Rafael,omega 3,optimum nutrition,13337.0,2.0,32/13/2023,Cartao,Não informado
+948,Rodrigo,glutamina,universal,17583.0,3.0,2024-11-14 18:14:51.955842,Cartão,Loja 2
+949,Paulo,omega 3,optimum nutrition,15026.0,1.0,2025-03-31 18:14:51.955850,Dinheiro,Loja 2
+950,Rodrigo,whey protein,atlhetica nutrition,8648.0,3.0,2025-03-10 18:14:51.955858,Não informado,Filial A
+951,Patrícia,hipercalorico,growth supplements,20626.0,1.0,2024-11-23 18:14:51.955866,Cartao,Não informado
+952,Rafael,albumina,black skull,8304.0,3.0,2024-11-16 18:14:51.955873,Não informado,Loja 2
+953,Fernanda,albumina,optimum nutrition,16647.0,2.0,2025-04-16 18:14:51.955880,Não informado,Filial A
+954,Gabriela,pre-treino,universal,22196.0,2.0,2025-09-28 18:14:51.955887,Pix,Loja 1
+955,Diego,hipercalorico,black skull,14276.0,2.0,2025-09-05 18:14:51.955894,Pix,Filial A
+956,Diego,multivitaminico,midway,22889.0,2.0,2025-07-03 18:14:51.955902,Pix,Não informado
+957,Fernanda,albumina,atlhetica nutrition,1118.0,3.0,2025-02-02 18:14:51.955909,Pix,Loja 2
+958,João,bcaa,atlhetica nutrition,16641.0,3.0,2025-01-23 18:14:51.955917,Não informado,Loja 1
+959,Gabriela,hipercalorico,bodyaction,20534.0,3.0,32/13/2023,Cartão,Não informado
+960,Carlos,glutamina,optimum nutrition,14854.0,2.0,2025-05-04 18:14:51.955932,Pix,Filial A
+961,Lucas,albumina,probiotica,13048.0,2.0,2024-11-22 18:14:51.955939,Cartão,Loja 1
+962,Carlos,multivitaminico,growth supplements,12664.0,1.0,2025-01-22 18:14:51.955946,Não informado,Loja 2
+963,Fernanda,albumina,integralmedica,20612.0,2.0,2025-02-14 18:14:51.955953,Dinheiro,Filial A
+964,João,hipercalorico,atlhetica nutrition,6156.0,2.0,2025-05-14 18:14:51.955961,Dinheiro,Loja 2
+965,Juliana,albumina,midway,14362.0,3.0,2024-11-19 18:14:51.955968,Cartao,Loja 2
+966,Rafael,multivitaminico,universal,1889.0,2.0,2024-10-04 18:14:51.955975,Cartão,Loja 1
+967,Camila,multivitaminico,atlhetica nutrition,21275.0,2.0,2025-07-02 18:14:51.955982,Pix,Loja 2
+968,Gabriela,hipercalorico,midway,783.0,2.0,2025-02-22 18:14:51.955989,Cartão,Loja 1
+969,Juliana,bcaa,integralmedica,22335.0,2.0,2025-08-05 18:14:51.955996,Não informado,Loja 2
+970,Rodrigo,albumina,universal,10282.0,3.0,2024-10-06 18:14:51.956011,Pix,Filial A
+971,Patrícia,glutamina,max titanium,2029.0,2.0,2025-03-18 18:14:51.956018,Dinheiro,Loja 1
+972,Gabriela,albumina,bodyaction,24024.0,1.0,2024-12-29 18:14:51.956026,Pix,Não informado
+973,Carlos,glutamina,growth supplements,8967.0,1.0,2025-08-04 18:14:51.956033,Dinheiro,Loja 2
+975,Fernanda,pre-treino,midway,18781.0,1.0,2025-01-17 18:14:51.956053,Pix,Não informado
+976,Fernanda,whey protein,universal,21542.0,3.0,2025-03-08 18:14:51.956060,Cartao,Não informado
+977,Patrícia,creatina,growth supplements,17185.0,3.0,32/13/2023,Não informado,Não informado
+978,Gabriela,whey protein,max titanium,7468.0,1.0,2025-06-25 18:14:51.956075,Não informado,Loja 2
+980,Mariana,bcaa,growth supplements,10527.0,2.0,2025-06-20 18:14:51.956090,Pix,Loja 2
+982,Lucas,pre-treino,max titanium,5942.0,2.0,2024-12-25 18:14:51.956104,Cartão,Filial A
+984,João,whey protein,growth supplements,23202.0,2.0,2025-08-13 18:14:51.956118,Pix,Loja 2
+985,Juliana,omega 3,optimum nutrition,14071.0,2.0,32/13/2023,Pix,Loja 2
+986,Patrícia,albumina,midway,21841.0,2.0,32/13/2023,Dinheiro,Loja 2
+987,Patrícia,barra proteica,optimum nutrition,2460.0,1.0,2025-04-28 18:14:51.956140,Não informado,Loja 1
+988,Lucas,glutamina,probiotica,1274.0,2.0,2025-01-25 18:14:51.956147,Não informado,Filial A
+989,Rodrigo,barra proteica,optimum nutrition,14682.0,3.0,2025-02-11 18:14:51.956154,Pix,Não informado
+990,Rafael,multivitaminico,optimum nutrition,10921.0,1.0,2025-06-17 18:14:51.956162,Não informado,Filial A
+991,Gabriela,hipercalorico,universal,19578.0,2.0,2025-08-26 18:14:51.956170,Dinheiro,Não informado
+992,Juliana,omega 3,optimum nutrition,12492.0,2.0,2025-07-18 18:14:51.956178,Cartao,Não informado
+993,Lucas,bcaa,optimum nutrition,13756.0,2.0,2024-12-20 18:14:51.956186,Dinheiro,Loja 2
+994,Gabriela,whey protein,integralmedica,23833.0,2.0,2024-11-18 18:14:51.956193,Dinheiro,Filial A
+995,Patrícia,hipercalorico,growth supplements,24698.0,1.0,2025-03-09 18:14:51.956201,Dinheiro,Loja 2
+996,Rafael,multivitaminico,integralmedica,9849.0,2.0,2025-03-18 18:14:51.956207,Pix,Filial A
+997,Fernanda,omega 3,atlhetica nutrition,20069.0,3.0,2025-07-06 18:14:51.956215,Pix,Loja 2
+998,Fernanda,whey protein,universal,1166.0,2.0,2024-12-22 18:14:51.956222,Cartao,Não informado
+999,Ana,bcaa,integralmedica,14611.0,2.0,2025-04-16 18:14:51.956229,Cartao,Loja 2
+1000,Lucas,barra proteica,optimum nutrition,22711.0,1.0,2025-05-24 18:14:51.956237,Pix,Filial A

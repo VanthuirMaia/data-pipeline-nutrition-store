@@ -1,6 +1,6 @@
 ID_Venda,Cliente,Produto,Marca,Preco,Quantidade,Data_Venda,Pagamento,Loja
 1,Rodrigo,Creatina,Integralmedica,246.86,2.0,2025-03-10 18:14:51.944741,Não informado,Loja 2
-2,Mariana,Pré-Treino,Atlhetica Nutrition,-156.11,2.0,2024-10-09 18:14:51.944767,Não informado,Loja 2
+2,Mariana,Pré-Treino,Atlhetica Nutrition,156.11,2.0,2024-10-09 18:14:51.944767,Não informado,Loja 2
 3,Rafael,BCAA,Midway,158.16,2.0,32/13/2023,Cartao,Filial A
 4,Bruna,Omega 3,Optimum Nutrition,64.97,2.0,2024-11-20 18:14:51.944787,Cartão,Loja 1
 5,Juliana,Hipercalórico,Integralmedica,98.49,2.0,2024-12-01 18:14:51.944813,Pix,Loja 1
@@ -24,7 +24,7 @@ ID_Venda,Cliente,Produto,Marca,Preco,Quantidade,Data_Venda,Pagamento,Loja
 24,Rodrigo,Whey Protein,Atlhetica Nutrition,62.73,2.0,2025-05-25 18:14:51.944994,Dinheiro,Loja 2
 25,Ana,Multivitamínico,Max Titanium,127.49,2.0,2025-04-07 18:14:51.945001,Pix,Filial A
 26,Mariana,Hipercalórico,Integralmedica,179.45,1.0,2025-01-04 18:14:51.945008,Não informado,Loja 1
-27,Fernanda,Whey Protein,Growth,-126.95,3.0,2025-08-25 18:14:51.945016,Dinheiro,Não informado
+27,Fernanda,Whey Protein,Growth,126.95,3.0,2025-08-25 18:14:51.945016,Dinheiro,Não informado
 28,Mariana,Omega 3,Integralmedica,191.27,2.0,32/13/2023,Cartão,Loja 1
 29,Juliana,Glutamina,Integralmedica,88.63,3.0,2025-02-09 18:14:51.945031,Não informado,Não informado
 30,Juliana,Multivitamínico,Max Titanium,213.52,3.0,2025-08-30 18:14:51.945038,Cartao,Loja 1
@@ -53,7 +53,7 @@ ID_Venda,Cliente,Produto,Marca,Preco,Quantidade,Data_Venda,Pagamento,Loja
 55,Lucas,Barra Proteica,Black Skull,233.19,1.0,2024-11-01 18:14:51.945248,Pix,Filial A
 56,Diego,Hipercalórico,Optimum Nutrition,224.41,2.0,32/13/2023,Cartao,Loja 2
 57,Camila,Multivitamínico,Black Skull,220.73,3.0,2025-07-24 18:14:51.945262,Pix,Loja 2
-58,Diego,Glutamina,Max Titanium,-229.16,1.0,2025-05-28 18:14:51.945270,Pix,Loja 1
+58,Diego,Glutamina,Max Titanium,229.16,1.0,2025-05-28 18:14:51.945270,Pix,Loja 1
 60,Ana,BCAA,Max Titanium,136.59,1.0,2025-03-15 18:14:51.945289,Não informado,Loja 2
 61,Diego,Pré-Treino,Integralmedica,222.18,1.0,2025-07-01 18:14:51.945300,Pix,Loja 2
 62,Camila,Omega 3,Max Titanium,114.28,3.0,2024-11-26 18:14:51.945312,Pix,Loja 2
@@ -66,7 +66,7 @@ ID_Venda,Cliente,Produto,Marca,Preco,Quantidade,Data_Venda,Pagamento,Loja
 70,Ana,Multivitamínico,Atlhetica Nutrition,176.77,3.0,2024-12-19 18:14:51.945381,Pix,Loja 2
 71,Camila,BCAA,Midway,97.4,2.0,2025-09-20 18:14:51.945388,Cartão,Não informado
 72,Juliana,BCAA,Optimum Nutrition,195.57,2.0,2025-05-11 18:14:51.945395,Pix,Loja 1
-74,Patrícia,Whey Protein,BodyAction,-213.72,2.0,32/13/2023,Cartao,Loja 1
+74,Patrícia,Whey Protein,BodyAction,213.72,2.0,32/13/2023,Cartao,Loja 1
 75,Rafael,Multivitamínico,Optimum Nutrition,201.69,3.0,2025-06-20 18:14:51.945417,Cartao,Filial A
 76,Mariana,Barra Proteica,Max Titanium,78.35,1.0,2024-11-12 18:14:51.945425,Pix,Não informado
 77,Mariana,Albumina,Black Skull,152.34,2.0,2025-08-28 18:14:51.945432,Dinheiro,Loja 2
@@ -90,13 +90,13 @@ ID_Venda,Cliente,Produto,Marca,Preco,Quantidade,Data_Venda,Pagamento,Loja
 96,Fernanda,Creatina,Growth,205.21,1.0,2025-02-25 18:14:51.945604,Cartao,Loja 1
 97,Paulo,Barra Proteica,Probiótica,177.04,1.0,2025-01-17 18:14:51.945616,Cartão,Filial A
 98,Paulo,Multivitamínico,BodyAction,226.13,1.0,32/13/2023,Cartao,Loja 1
-99,Diego,Glutamina,Max Titanium,-246.8,2.0,2025-06-11 18:14:51.945633,Cartão,Loja 1
+99,Diego,Glutamina,Max Titanium,246.8,2.0,2025-06-11 18:14:51.945633,Cartão,Loja 1
 100,Gabriela,BCAA,Growth,142.64,1.0,2025-05-23 18:14:51.945640,Não informado,Não informado
 101,Mariana,Multivitamínico,Black Skull,243.71,2.0,2025-09-27 18:14:51.945647,Dinheiro,Não informado
 102,Ana,Glutamina,Midway,190.16,2.0,2025-07-24 18:14:51.945654,Não informado,Loja 1
 103,Diego,Multivitamínico,Growth,158.7,2.0,2025-02-18 18:14:51.945660,Cartao,Loja 1
 104,Carlos,Creatina,Atlhetica Nutrition,235.57,2.0,2025-08-16 18:14:51.945667,Dinheiro,Não informado
-105,Gabriela,Omega 3,Max Titanium,-73.17,3.0,2025-07-23 18:14:51.945674,Cartao,Loja 1
+105,Gabriela,Omega 3,Max Titanium,73.17,3.0,2025-07-23 18:14:51.945674,Cartao,Loja 1
 107,Diego,Pré-Treino,BodyAction,221.57,2.0,2025-01-10 18:14:51.945688,Cartão,Loja 2
 108,João,Hipercalórico,Probiótica,58.58,2.0,2024-10-21 18:14:51.945696,Pix,Não informado
 109,Diego,Barra Proteica,Integralmedica,131.31,2.0,2024-11-27 18:14:51.945703,Cartao,Loja 1
@@ -123,7 +123,7 @@ ID_Venda,Cliente,Produto,Marca,Preco,Quantidade,Data_Venda,Pagamento,Loja
 131,Mariana,Whey Protein,Atlhetica Nutrition,126.51,2.0,2025-01-23 18:14:51.946288,Cartão,Loja 2
 132,Bruna,BCAA,Integralmedica,53.28,2.0,2025-03-09 18:14:51.946303,Cartao,Filial A
 133,Camila,Pré-Treino,Growth,70.26,2.0,2024-10-30 18:14:51.946316,Cartão,Filial A
-134,Rafael,Omega 3,Optimum Nutrition,-151.34,3.0,32/13/2023,Dinheiro,Filial A
+134,Rafael,Omega 3,Optimum Nutrition,151.34,3.0,32/13/2023,Dinheiro,Filial A
 135,Ana,Multivitamínico,Optimum Nutrition,210.24,2.0,2025-02-20 18:14:51.946345,Cartão,Loja 1
 136,Mariana,Hipercalórico,Black Skull,173.37,1.0,32/13/2023,Dinheiro,Loja 2
 137,Bruna,Barra Proteica,Integralmedica,92.12,1.0,2025-05-17 18:14:51.946367,Cartão,Loja 2
@@ -132,11 +132,11 @@ ID_Venda,Cliente,Produto,Marca,Preco,Quantidade,Data_Venda,Pagamento,Loja
 140,Diego,Hipercalórico,Black Skull,206.7,2.0,2025-08-10 18:14:51.946393,Não informado,Filial A
 141,Bruna,Hipercalórico,Max Titanium,182.58,1.0,2025-02-18 18:14:51.946401,Cartao,Loja 2
 142,Bruna,Multivitamínico,Atlhetica Nutrition,148.37,2.0,2025-02-21 18:14:51.946408,Pix,Loja 2
-143,Lucas,BCAA,Midway,-209.24,2.0,2025-08-13 18:14:51.946416,Dinheiro,Loja 1
+143,Lucas,BCAA,Midway,209.24,2.0,2025-08-13 18:14:51.946416,Dinheiro,Loja 1
 144,Ana,Multivitamínico,Atlhetica Nutrition,183.21,3.0,2025-04-13 18:14:51.946424,Não informado,Loja 1
 145,Ana,barra proteica,Integralmedica,103.47,1.0,2024-11-20 18:14:51.946433,Cartão,Não informado
 146,Lucas,Glutamina,BodyAction,56.41,2.0,2025-02-10 18:14:51.946447,Não informado,Filial A
-147,Patrícia,Hipercalórico,Black Skull,-190.65,2.0,2025-07-31 18:14:51.946460,Cartao,Loja 2
+147,Patrícia,Hipercalórico,Black Skull,190.65,2.0,2025-07-31 18:14:51.946460,Cartao,Loja 2
 148,Mariana,Creatina,Atlhetica Nutrition,74.52,3.0,2024-10-01 18:14:51.946473,Cartao,Loja 1
 149,Rafael,BCAA,Growth,87.31,2.0,2024-10-01 18:14:51.946486,Cartao,Loja 2
 150,Rodrigo,Albumina,Atlhetica Nutrition,86.79,3.0,2025-03-01 18:14:51.946500,Pix,Loja 2
@@ -161,7 +161,7 @@ ID_Venda,Cliente,Produto,Marca,Preco,Quantidade,Data_Venda,Pagamento,Loja
 169,Paulo,BCAA,BodyAction,225.01,2.0,2025-01-20 18:14:51.946700,Cartão,Não informado
 170,João,Barra Proteica,BodyAction,132.31,1.0,2024-10-03 18:14:51.946712,Não informado,Não informado
 171,Ana,Creatina,Black Skull,166.04,1.0,2025-06-03 18:14:51.946720,Cartão,Loja 1
-172,Gabriela,Hipercalórico,Max Titanium,-215.99,2.0,2025-02-13 18:14:51.946728,Cartão,Filial A
+172,Gabriela,Hipercalórico,Max Titanium,215.99,2.0,2025-02-13 18:14:51.946728,Cartão,Filial A
 173,Rafael,Hipercalórico,Black Skull,91.36,2.0,2025-01-22 18:14:51.946740,Pix,Não informado
 174,Ana,glutamina,Growth,154.86,3.0,2025-07-19 18:14:51.946753,Dinheiro,Não informado
 175,Juliana,Whey Protein,Max Titanium,139.87,2.0,2025-03-14 18:14:51.946767,Cartao,Loja 2
@@ -222,7 +222,7 @@ ID_Venda,Cliente,Produto,Marca,Preco,Quantidade,Data_Venda,Pagamento,Loja
 231,Carlos,Omega 3,Growth,59.56,1.0,2025-08-12 18:14:51.947325,Pix,Loja 1
 232,João,Multivitamínico,Max Titanium,231.01,2.0,2025-06-26 18:14:51.947338,Dinheiro,Loja 1
 233,Camila,Multivitamínico,Integralmedica,244.74,2.0,2024-10-13 18:14:51.947356,Dinheiro,Não informado
-234,Rodrigo,Pré-Treino,Max Titanium,-113.69,2.0,2025-09-18 18:14:51.947366,Não informado,Não informado
+234,Rodrigo,Pré-Treino,Max Titanium,113.69,2.0,2025-09-18 18:14:51.947366,Não informado,Não informado
 235,Bruna,Creatina,Universal,153.66,1.0,2025-03-27 18:14:51.947377,Cartao,Loja 2
 236,Carlos,BCAA,Atlhetica Nutrition,224.69,2.0,2025-08-07 18:14:51.947389,Cartao,Loja 2
 237,Paulo,Creatina,Integralmedica,129.59,1.0,2024-12-18 18:14:51.947401,Pix,Loja 2
@@ -247,7 +247,7 @@ ID_Venda,Cliente,Produto,Marca,Preco,Quantidade,Data_Venda,Pagamento,Loja
 256,Diego,Whey Protein,Universal,110.65,2.0,2025-03-16 18:14:51.947549,Cartao,Loja 2
 257,Diego,Pré-Treino,Optimum Nutrition,199.38,2.0,2025-03-25 18:14:51.947557,Cartão,Loja 2
 258,Juliana,BCAA,Max Titanium,90.04,1.0,2024-11-13 18:14:51.947565,Cartão,Loja 1
-259,Bruna,Whey Protein,Universal,-142.64,2.0,2025-03-07 18:14:51.947575,Cartão,Não informado
+259,Bruna,Whey Protein,Universal,142.64,2.0,2025-03-07 18:14:51.947575,Cartão,Não informado
 260,Mariana,BCAA,Atlhetica Nutrition,103.13,1.0,2025-04-16 18:14:51.947582,Cartão,Não informado
 261,Bruna,Omega 3,Growth,74.19,2.0,2024-10-13 18:14:51.947591,Cartao,Loja 2
 262,Camila,Barra Proteica,Growth,163.37,2.0,2025-08-09 18:14:51.947601,Pix,Loja 1
@@ -256,7 +256,7 @@ ID_Venda,Cliente,Produto,Marca,Preco,Quantidade,Data_Venda,Pagamento,Loja
 265,Mariana,Multivitamínico,Midway,63.98,2.0,2025-01-03 18:14:51.947626,Cartão,Loja 2
 266,Diego,Albumina,BodyAction,200.55,2.0,2025-09-02 18:14:51.947634,Dinheiro,Loja 1
 267,Camila,Whey Protein,Midway,150.69,2.0,2024-10-10 18:14:51.947642,Pix,Filial A
-268,Mariana,Pré-Treino,Growth,-212.72,2.0,2025-04-28 18:14:51.947650,Cartao,Loja 1
+268,Mariana,Pré-Treino,Growth,212.72,2.0,2025-04-28 18:14:51.947650,Cartao,Loja 1
 269,Rodrigo,Barra Proteica,Max Titanium,240.82,1.0,2025-09-18 18:14:51.947658,Não informado,Loja 2
 270,Juliana,Barra Proteica,Max Titanium,196.98,2.0,2025-09-27 18:14:51.947666,Cartao,Loja 1
 271,João,Barra Proteica,Max Titanium,80.36,2.0,2025-03-04 18:14:51.947676,Dinheiro,Loja 1
@@ -277,7 +277,7 @@ ID_Venda,Cliente,Produto,Marca,Preco,Quantidade,Data_Venda,Pagamento,Loja
 288,Rafael,bcaa,BodyAction,169.59,2.0,2024-11-06 18:14:51.947858,Cartão,Loja 2
 289,Diego,Barra Proteica,Universal,132.18,2.0,2025-06-11 18:14:51.947871,Cartão,Não informado
 290,Diego,Barra Proteica,Integralmedica,187.78,3.0,2024-12-05 18:14:51.947881,Cartão,Não informado
-291,Juliana,Whey Protein,Black Skull,-182.06,2.0,2024-12-27 18:14:51.947889,Cartão,Loja 1
+291,Juliana,Whey Protein,Black Skull,182.06,2.0,2024-12-27 18:14:51.947889,Cartão,Loja 1
 292,Bruna,Whey Protein,Growth,219.92,1.0,2025-06-01 18:14:51.947899,Não informado,Não informado
 293,Camila,BCAA,Optimum Nutrition,175.19,1.0,2025-08-24 18:14:51.947912,Cartao,Filial A
 294,Patrícia,Omega 3,Optimum Nutrition,197.49,3.0,2025-02-17 18:14:51.947934,Não informado,Loja 2
@@ -289,7 +289,7 @@ ID_Venda,Cliente,Produto,Marca,Preco,Quantidade,Data_Venda,Pagamento,Loja
 301,Camila,Hipercalórico,Optimum Nutrition,170.39,2.0,2025-08-28 18:14:51.948003,Cartão,Loja 2
 302,Rodrigo,Creatina,Probiótica,212.97,2.0,2025-08-05 18:14:51.948010,Cartao,Não informado
 303,Camila,Whey Protein,Growth,130.12,2.0,2025-03-29 18:14:51.948019,Pix,Filial A
-304,Diego,BCAA,Universal,-107.83,2.0,2025-08-28 18:14:51.948029,Cartao,Loja 1
+304,Diego,BCAA,Universal,107.83,2.0,2025-08-28 18:14:51.948029,Cartao,Loja 1
 305,Juliana,Omega 3,BodyAction,158.21,2.0,2025-03-08 18:14:51.948042,Não informado,Loja 2
 306,Carlos,Glutamina,BodyAction,115.29,2.0,2025-05-17 18:14:51.948057,Não informado,Loja 2
 307,Paulo,Barra Proteica,Optimum Nutrition,187.74,3.0,2025-04-22 18:14:51.948068,Cartão,Loja 1
@@ -298,7 +298,7 @@ ID_Venda,Cliente,Produto,Marca,Preco,Quantidade,Data_Venda,Pagamento,Loja
 310,Diego,whey protein,Midway,166.07,2.0,2025-03-21 18:14:51.948107,Pix,Não informado
 312,Juliana,Glutamina,Probiótica,76.17,2.0,2025-03-18 18:14:51.948134,Dinheiro,Não informado
 313,Rafael,Glutamina,Atlhetica Nutrition,51.83,2.0,2025-07-31 18:14:51.948146,Pix,Loja 2
-314,Juliana,Multivitamínico,Optimum Nutrition,-63.47,2.0,2025-05-09 18:14:51.948157,Cartão,Loja 1
+314,Juliana,Multivitamínico,Optimum Nutrition,63.47,2.0,2025-05-09 18:14:51.948157,Cartão,Loja 1
 315,Rafael,Omega 3,BodyAction,230.89,2.0,2025-01-26 18:14:51.948167,Não informado,Loja 2
 316,João,Creatina,Atlhetica,210.38,2.0,2025-05-18 18:14:51.948174,Cartao,Loja 1
 317,Mariana,Creatina,BodyAction,118.43,2.0,32/13/2023,Não informado,Filial A
@@ -309,14 +309,14 @@ ID_Venda,Cliente,Produto,Marca,Preco,Quantidade,Data_Venda,Pagamento,Loja
 322,Rodrigo,Whey Protein,Probiótic@,95.91,2.0,2025-05-16 18:14:51.948253,Dinheiro,Filial A
 324,Patrícia,Albumina,BodyAction,63.19,1.0,2025-09-22 18:14:51.948273,Pix,Loja 2
 325,Gabriela,Barra Proteica,BodyAction,127.2,2.0,2024-10-11 18:14:51.948288,Pix,Filial A
-326,Diego,Barra Proteica,Max Titanium,-125.37,2.0,2024-11-27 18:14:51.948299,Cartao,Filial A
+326,Diego,Barra Proteica,Max Titanium,125.37,2.0,2024-11-27 18:14:51.948299,Cartao,Filial A
 327,Mariana,Glutamina,BodyAction,97.09,1.0,2024-11-03 18:14:51.948308,Cartao,Loja 1
 328,Bruna,BCAA,Integralmedica,165.61,1.0,2025-09-07 18:14:51.948315,Cartão,Loja 2
 330,Rodrigo,Glutamina,Max Titanium,160.61,1.0,2024-12-02 18:14:51.948337,Cartão,Não informado
 331,Patrícia,Hipercalórico,BodyAction,223.27,1.0,32/13/2023,Cartão,Não informado
 334,Carlos,Hipercalórico,Midway,173.04,2.0,2025-02-21 18:14:51.948399,Dinheiro,Filial A
 335,Fernanda,BCAA,Midway,206.98,1.0,2025-01-31 18:14:51.948411,Cartao,Loja 1
-336,Rafael,Whey Protein,Integralmedica,-229.36,2.0,2025-09-18 18:14:51.948423,Dinheiro,Não informado
+336,Rafael,Whey Protein,Integralmedica,229.36,2.0,2025-09-18 18:14:51.948423,Dinheiro,Não informado
 337,Camila,Albumina,BodyAction,52.94,1.0,2024-12-11 18:14:51.948436,Dinheiro,Loja 1
 338,Juliana,Multivitamínico,Max Titanium,184.19,2.0,2025-08-22 18:14:51.948450,Não informado,Loja 2
 339,Patrícia,Creatina,Integralmedica,238.61,2.0,2025-09-02 18:14:51.948464,Pix,Filial A
@@ -386,7 +386,7 @@ ID_Venda,Cliente,Produto,Marca,Preco,Quantidade,Data_Venda,Pagamento,Loja
 407,Diego,Omega 3,Growth,82.99,1.0,2024-11-25 18:14:51.949373,Dinheiro,Loja 2
 409,Carlos,Barra Proteica,Atlhetica Nutrition,195.02,2.0,2025-07-28 18:14:51.949399,Dinheiro,Loja 1
 411,Bruna,Omega 3,BodyAction,164.48,1.0,2025-02-27 18:14:51.949420,Cartao,Filial A
-412,Bruna,Whey Protein,Growth,-144.05,3.0,2024-12-14 18:14:51.949451,Dinheiro,Não informado
+412,Bruna,Whey Protein,Growth,144.05,3.0,2024-12-14 18:14:51.949451,Dinheiro,Não informado
 413,Diego,Creatina,Atlhetica Nutrition,91.18,1.0,2025-06-30 18:14:51.949463,Cartão,Loja 2
 414,Fernanda,BCAA,Universal,172.82,3.0,2024-11-20 18:14:51.949474,Pix,Não informado
 415,Gabriela,Hipercalórico,Black Skull,94.28,3.0,2024-11-20 18:14:51.949486,Não informado,Loja 2
@@ -416,7 +416,7 @@ ID_Venda,Cliente,Produto,Marca,Preco,Quantidade,Data_Venda,Pagamento,Loja
 442,Mariana,Barra Proteica,Integr@lmedic@,101.84,3.0,2025-08-11 18:14:51.949858,Cartão,Loja 2
 443,Gabriela,Omega 3,Black Skull,221.11,2.0,2025-07-14 18:14:51.949869,Dinheiro,Loja 1
 444,Rafael,Glutamina,Max Titanium,158.69,3.0,2025-09-25 18:14:51.949881,Não informado,Loja 1
-445,Fernanda,Albumina,Universal,-217.36,2.0,2024-12-12 18:14:51.949892,Cartao,Não informado
+445,Fernanda,Albumina,Universal,217.36,2.0,2024-12-12 18:14:51.949892,Cartao,Não informado
 446,Gabriela,Omega 3,BodyAction,130.35,3.0,2025-07-31 18:14:51.949903,Dinheiro,Loja 2
 447,Patrícia,BCAA,Universal,53.42,2.0,2025-07-08 18:14:51.949914,Não informado,Loja 2
 448,Juliana,Creatina,BodyAction,223.17,2.0,2025-07-13 18:14:51.949926,Cartao,Filial A
@@ -471,7 +471,7 @@ ID_Venda,Cliente,Produto,Marca,Preco,Quantidade,Data_Venda,Pagamento,Loja
 499,Juliana,Creatina,Black Skull,111.01,1.0,2025-01-13 18:14:51.950484,Não informado,Não informado
 500,Diego,Albumina,Probiótica,52.78,1.0,32/13/2023,Cartão,Filial A
 501,João,Omega 3,Growth,102.9,2.0,2025-05-18 18:14:51.950499,Dinheiro,Loja 2
-502,Camila,Creatina,Atlhetica Nutrition,-105.9,2.0,2024-10-11 18:14:51.950507,Pix,Loja 1
+502,Camila,Creatina,Atlhetica Nutrition,105.9,2.0,2024-10-11 18:14:51.950507,Pix,Loja 1
 503,Lucas,Pré-Treino,Probiótica,146.54,2.0,2024-11-09 18:14:51.950514,Dinheiro,Filial A
 504,Fernanda,multivitamínico,BodyAction,223.11,2.0,2025-03-22 18:14:51.950522,Cartao,Filial A
 506,Diego,Whey Protein,Integralmedica,56.36,2.0,2025-03-01 18:14:51.950538,Cartão,Filial A
@@ -485,7 +485,7 @@ ID_Venda,Cliente,Produto,Marca,Preco,Quantidade,Data_Venda,Pagamento,Loja
 515,Camila,Whey Protein,Optimum Nutrition,214.17,2.0,2024-12-14 18:14:51.950615,Cartão,Não informado
 516,Patrícia,Barra Proteica,Universal,195.22,2.0,2025-03-12 18:14:51.950623,Dinheiro,Loja 2
 517,Juliana,Albumina,Black Skull,57.81,2.0,2025-04-19 18:14:51.950631,Dinheiro,Loja 2
-518,Paulo,Whey Protein,Probiótica,-79.68,1.0,2025-06-15 18:14:51.950638,Cartão,Loja 1
+518,Paulo,Whey Protein,Probiótica,79.68,1.0,2025-06-15 18:14:51.950638,Cartão,Loja 1
 519,Ana,Whey Protein,Black Skull,168.75,2.0,2025-01-06 18:14:51.950645,Não informado,Loja 1
 520,Carlos,Glutamina,Growth,163.54,2.0,2025-07-20 18:14:51.950652,Dinheiro,Não informado
 521,Paulo,Barra Proteica,Midway,127.64,3.0,2024-12-25 18:14:51.950659,Cartão,Não informado
@@ -494,13 +494,13 @@ ID_Venda,Cliente,Produto,Marca,Preco,Quantidade,Data_Venda,Pagamento,Loja
 524,Juliana,Whey Protein,Probiótica,125.01,3.0,2024-12-06 18:14:51.950683,Pix,Não informado
 525,Bruna,Multivitamínico,Growth,53.21,1.0,2024-10-12 18:14:51.950690,Dinheiro,Loja 2
 526,Fernanda,Multivitamínico,Growth,156.18,2.0,2025-05-18 18:14:51.950697,Dinheiro,Não informado
-527,João,Albumina,Black Skull,-140.89,2.0,2024-11-16 18:14:51.950704,Não informado,Loja 2
+527,João,Albumina,Black Skull,140.89,2.0,2024-11-16 18:14:51.950704,Não informado,Loja 2
 528,Fernanda,Albumina,Universal,244.91,2.0,2024-10-24 18:14:51.950711,Cartao,Loja 1
 529,Camila,Whey Protein,Probiótica,67.05,2.0,32/13/2023,Dinheiro,Loja 2
 530,Camila,BCAA,Universal,230.89,1.0,2025-01-18 18:14:51.950726,Cartao,Filial A
 531,João,Glutamina,Black Skull,133.79,2.0,2025-09-17 18:14:51.950734,Cartão,Filial A
 532,João,Whey Protein,Probiótica,101.89,1.0,2025-01-21 18:14:51.950742,Não informado,Loja 2
-533,Mariana,Albumina,Integralmedica,-140.61,2.0,2024-10-04 18:14:51.950749,Pix,Não informado
+533,Mariana,Albumina,Integralmedica,140.61,2.0,2024-10-04 18:14:51.950749,Pix,Não informado
 534,Mariana,BCAA,Midway,159.16,3.0,2025-01-30 18:14:51.950756,Cartão,Loja 2
 535,Lucas,Whey Protein,Growth,110.66,2.0,2025-07-27 18:14:51.950763,Pix,Loja 2
 536,Patrícia,Whey Protein,Universal,117.26,3.0,2025-07-08 18:14:51.950771,Não informado,Loja 2
@@ -520,7 +520,7 @@ ID_Venda,Cliente,Produto,Marca,Preco,Quantidade,Data_Venda,Pagamento,Loja
 552,Mariana,Creatina,Optimum Nutrition,247.83,2.0,2025-06-03 18:14:51.950911,Não informado,Filial A
 553,João,Glutamina,Atlhetic@ Nutrition,232.42,2.0,2025-01-21 18:14:51.950918,Não informado,Não informado
 554,Rodrigo,Creatina,Atlhetica Nutrition,77.36,2.0,2025-04-14 18:14:51.950925,Dinheiro,Loja 2
-555,Lucas,Albumina,Max Titanium,-237.78,2.0,2025-07-09 18:14:51.950933,Cartao,Loja 1
+555,Lucas,Albumina,Max Titanium,237.78,2.0,2025-07-09 18:14:51.950933,Cartao,Loja 1
 556,Mariana,Glutamina,Atlhetica Nutrition,78.27,1.0,2025-02-06 18:14:51.950940,Não informado,Não informado
 557,Carlos,Albumina,Optimum Nutrition,182.92,2.0,2025-04-20 18:14:51.950947,Dinheiro,Loja 1
 558,Juliana,BCAA,Max Titanium,141.8,2.0,2024-12-15 18:14:51.950954,Pix,Não informado
@@ -545,7 +545,7 @@ ID_Venda,Cliente,Produto,Marca,Preco,Quantidade,Data_Venda,Pagamento,Loja
 578,Carlos,BCAA,Atlhetica Nutrition,172.35,1.0,2025-07-18 18:14:51.951120,Cartao,Não informado
 579,João,Creatina,Atlhetica,86.45,1.0,2024-12-14 18:14:51.951130,Cartao,Filial A
 580,Lucas,Creatina,Optimum Nutrition,96.42,3.0,2025-01-30 18:14:51.951138,Não informado,Não informado
-581,Patrícia,Hipercalórico,Growth,-203.29,2.0,2024-10-27 18:14:51.951145,Não informado,Filial A
+581,Patrícia,Hipercalórico,Growth,203.29,2.0,2024-10-27 18:14:51.951145,Não informado,Filial A
 582,Rafael,BCAA,Max Titanium,120.93,2.0,2025-08-09 18:14:51.951153,Cartão,Filial A
 583,João,Whey Protein,Midway,244.76,2.0,2025-07-13 18:14:51.951161,Não informado,Loja 2
 584,Paulo,Glutamina,BodyAction,243.83,2.0,2025-09-08 18:14:51.951168,Cartao,Loja 2
@@ -565,7 +565,7 @@ ID_Venda,Cliente,Produto,Marca,Preco,Quantidade,Data_Venda,Pagamento,Loja
 601,Juliana,Barra Proteica,Growth,102.37,2.0,2025-08-12 18:14:51.951568,Cartao,Filial A
 602,Patrícia,Pré-Treino,Universal,242.6,2.0,2025-02-02 18:14:51.951576,Cartao,Loja 2
 603,Bruna,Omega 3,Max Titanium,153.89,1.0,2025-08-30 18:14:51.951585,Cartao,Loja 2
-604,Lucas,creatina,Atlhetic@ Nutrition,-162.42,3.0,2025-03-03 18:14:51.951595,Cartao,Loja 1
+604,Lucas,creatina,Atlhetic@ Nutrition,162.42,3.0,2025-03-03 18:14:51.951595,Cartao,Loja 1
 605,Rafael,Whey Protein,Black Skull,55.41,2.0,2025-09-18 18:14:51.951605,Cartao,Loja 1
 606,Fernanda,BCAA,Universal,106.24,2.0,2025-01-10 18:14:51.951612,Não informado,Não informado
 607,Rafael,Pré-Treino,Midway,91.05,2.0,2024-10-08 18:14:51.951620,Não informado,Não informado
@@ -578,9 +578,9 @@ ID_Venda,Cliente,Produto,Marca,Preco,Quantidade,Data_Venda,Pagamento,Loja
 614,Paulo,Omega 3,Growth,182.66,1.0,2025-08-08 18:14:51.951688,Pix,Loja 2
 616,Fernanda,omega 3,Max Titanium,170.13,3.0,2025-04-29 18:14:51.951714,Pix,Loja 1
 617,Gabriela,Whey Protein,Midway,179.37,2.0,2025-02-27 18:14:51.951724,Cartao,Loja 1
-618,Paulo,Barra Proteica,Max Titanium,-53.11,1.0,2025-05-30 18:14:51.951737,Cartao,Loja 1
+618,Paulo,Barra Proteica,Max Titanium,53.11,1.0,2025-05-30 18:14:51.951737,Cartao,Loja 1
 619,Gabriela,BCAA,Black Skull,126.3,3.0,2025-01-05 18:14:51.951749,Cartao,Loja 1
-620,Carlos,bcaa,Integralmedica,-131.56,2.0,2025-07-12 18:14:51.951756,Cartao,Filial A
+620,Carlos,bcaa,Integralmedica,131.56,2.0,2025-07-12 18:14:51.951756,Cartao,Filial A
 621,João,Whey Protein,Midway,61.76,2.0,2025-09-29 18:14:51.951764,Pix,Loja 2
 622,Bruna,Albumina,Bl@ck Skull,134.98,2.0,2024-12-31 18:14:51.951771,Pix,Filial A
 623,Gabriela,Whey Protein,Black Skull,73.77,2.0,2025-05-25 18:14:51.951781,Pix,Não informado
@@ -590,13 +590,13 @@ ID_Venda,Cliente,Produto,Marca,Preco,Quantidade,Data_Venda,Pagamento,Loja
 627,João,Albumina,Universal,172.18,1.0,2025-04-28 18:14:51.951821,Pix,Loja 2
 628,Ana,Omega 3,Midway,155.58,1.0,2025-07-12 18:14:51.951828,Cartao,Loja 1
 629,Ana,Whey Protein,Growth,129.78,1.0,2025-04-26 18:14:51.951836,Dinheiro,Loja 1
-631,Gabriela,Albumina,Integralmedica,-109.37,2.0,2025-09-01 18:14:51.951852,Dinheiro,Filial A
+631,Gabriela,Albumina,Integralmedica,109.37,2.0,2025-09-01 18:14:51.951852,Dinheiro,Filial A
 632,Rodrigo,pré-treino,Universal,238.66,2.0,2024-12-12 18:14:51.951860,Não informado,Loja 1
 633,Gabriela,Albumina,Growth,237.05,1.0,2025-01-03 18:14:51.951868,Pix,Não informado
 635,Carlos,Whey Protein,Probiótica,119.92,2.0,2024-12-09 18:14:51.951883,Dinheiro,Loja 1
 636,Mariana,Albumina,Midway,146.86,2.0,2025-04-30 18:14:51.951890,Pix,Filial A
 638,Bruna,Albumina,Max Titanium,187.61,1.0,2025-01-25 18:14:51.951911,Dinheiro,Filial A
-639,Carlos,Glutamina,Bl@ck Skull,-120.8,1.0,2025-08-12 18:14:51.951924,Cartao,Filial A
+639,Carlos,Glutamina,Bl@ck Skull,120.8,1.0,2025-08-12 18:14:51.951924,Cartao,Filial A
 640,Patrícia,Barra Proteica,Midway,148.38,2.0,2025-09-24 18:14:51.951933,Cartão,Filial A
 641,Rafael,Glutamina,Growth,192.37,2.0,32/13/2023,Dinheiro,Não informado
 642,Bruna,BCAA,Growth,160.94,1.0,2024-10-27 18:14:51.951949,Não informado,Loja 1
@@ -604,11 +604,11 @@ ID_Venda,Cliente,Produto,Marca,Preco,Quantidade,Data_Venda,Pagamento,Loja
 644,Ana,Pré-Treino,Black Skull,60.68,1.0,2025-01-14 18:14:51.951963,Não informado,Não informado
 645,Ana,Barra Proteica,Max Titanium,194.58,3.0,2025-06-08 18:14:51.951970,Dinheiro,Loja 2
 646,Juliana,Hipercalórico,BodyAction,82.6,1.0,2025-08-03 18:14:51.951980,Cartao,Loja 1
-647,Patrícia,Multivitamínico,Integralmedica,-144.08,3.0,2025-03-27 18:14:51.951994,Pix,Não informado
+647,Patrícia,Multivitamínico,Integralmedica,144.08,3.0,2025-03-27 18:14:51.951994,Pix,Não informado
 648,Paulo,Whey Protein,Integralmedica,200.14,3.0,2025-05-28 18:14:51.952007,Cartao,Não informado
-649,Juliana,Hipercalórico,Universal,-125.19,1.0,2025-07-21 18:14:51.952021,Cartão,Filial A
+649,Juliana,Hipercalórico,Universal,125.19,1.0,2025-07-21 18:14:51.952021,Cartão,Filial A
 650,Ana,BCAA,Optimum Nutrition,59.68,2.0,32/13/2023,Cartao,Loja 2
-651,Bruna,Whey Protein,BodyAction,-103.2,1.0,2025-09-24 18:14:51.952038,Não informado,Loja 1
+651,Bruna,Whey Protein,BodyAction,103.2,1.0,2025-09-24 18:14:51.952038,Não informado,Loja 1
 652,Lucas,Creatina,Probiótica,171.66,2.0,2025-03-24 18:14:51.952046,Não informado,Filial A
 653,João,Creatina,Univers@l,58.6,2.0,2025-05-01 18:14:51.952054,Pix,Filial A
 654,Gabriela,Barra Proteica,Black Skull,107.06,1.0,32/13/2023,Não informado,Loja 1
@@ -624,7 +624,7 @@ ID_Venda,Cliente,Produto,Marca,Preco,Quantidade,Data_Venda,Pagamento,Loja
 664,Juliana,BCAA,Optimum Nutrition,101.66,2.0,2025-06-07 18:14:51.952162,Pix,Loja 2
 665,Ana,BCAA,Midway,134.66,2.0,2025-01-08 18:14:51.952170,Dinheiro,Loja 2
 666,Patrícia,Multivitamínico,BodyAction,146.65,3.0,2025-05-15 18:14:51.952178,Dinheiro,Não informado
-667,Ana,Multivitamínico,Midway,-74.86,3.0,2025-05-27 18:14:51.952185,Dinheiro,Loja 2
+667,Ana,Multivitamínico,Midway,74.86,3.0,2025-05-27 18:14:51.952185,Dinheiro,Loja 2
 668,Juliana,Hipercalórico,Integralmedica,93.67,1.0,2025-03-10 18:14:51.952193,Pix,Não informado
 669,Ana,multivitamínico,Growth,112.64,2.0,2024-11-11 18:14:51.952201,Cartão,Não informado
 670,Juliana,Glutamina,Optimum Nutrition,144.65,2.0,2025-02-09 18:14:51.952210,Pix,Loja 1
@@ -697,7 +697,7 @@ ID_Venda,Cliente,Produto,Marca,Preco,Quantidade,Data_Venda,Pagamento,Loja
 738,Lucas,Pré-Treino,Black Skull,206.6,3.0,2025-07-18 18:14:51.952770,Dinheiro,Não informado
 739,Rodrigo,Glutamina,Probiótica,167.02,3.0,2025-09-24 18:14:51.952784,Não informado,Filial A
 740,Fernanda,Creatina,Universal,142.03,1.0,2025-03-03 18:14:51.952791,Não informado,Loja 2
-741,João,Albumina,Max Titanium,-204.67,2.0,2024-12-13 18:14:51.952799,Não informado,Loja 1
+741,João,Albumina,Max Titanium,204.67,2.0,2024-12-13 18:14:51.952799,Não informado,Loja 1
 742,Juliana,Creatina,Black Skull,146.41,3.0,2024-12-30 18:14:51.952806,Pix,Loja 1
 743,Rodrigo,Barra Proteica,Max Titanium,148.72,2.0,2025-05-24 18:14:51.952814,Cartão,Loja 1
 744,Bruna,Whey Protein,Midway,219.68,1.0,2025-07-14 18:14:51.952821,Cartao,Não informado
@@ -706,7 +706,7 @@ ID_Venda,Cliente,Produto,Marca,Preco,Quantidade,Data_Venda,Pagamento,Loja
 747,Ana,Creatina,Max Titanium,206.54,1.0,2025-07-22 18:14:51.952843,Cartao,Loja 1
 748,Mariana,Omega 3,Black Skull,220.22,2.0,2024-10-08 18:14:51.952854,Não informado,Loja 2
 749,Bruna,Multivitamínico,Universal,97.77,2.0,2024-11-07 18:14:51.952866,Não informado,Loja 1
-750,Gabriela,Hipercalórico,Black Skull,-106.79,1.0,2025-04-11 18:14:51.952877,Cartão,Não informado
+750,Gabriela,Hipercalórico,Black Skull,106.79,1.0,2025-04-11 18:14:51.952877,Cartão,Não informado
 751,Lucas,Hipercalórico,Max Titanium,83.44,2.0,2025-04-23 18:14:51.952887,Cartão,Loja 2
 752,Gabriela,Albumina,Max Titanium,190.96,3.0,2025-02-23 18:14:51.952898,Pix,Loja 2
 753,Ana,Whey Protein,Atlhetica Nutrition,130.38,3.0,2025-07-17 18:14:51.952911,Dinheiro,Não informado
@@ -754,7 +754,7 @@ ID_Venda,Cliente,Produto,Marca,Preco,Quantidade,Data_Venda,Pagamento,Loja
 799,Carlos,Albumina,BodyAction,144.0,2.0,2024-10-25 18:14:51.954372,Cartao,Loja 1
 800,Diego,Whey Protein,Atlhetica Nutrition,101.12,2.0,2025-04-04 18:14:51.954379,Cartao,Loja 2
 801,Fernanda,Albumina,Probiótica,82.62,2.0,2025-08-12 18:14:51.954387,Cartao,Filial A
-802,Fernanda,Whey Protein,Black Skull,-223.8,2.0,2025-09-26 18:14:51.954395,Não informado,Filial A
+802,Fernanda,Whey Protein,Black Skull,223.8,2.0,2025-09-26 18:14:51.954395,Não informado,Filial A
 803,João,BCAA,Optimum Nutrition,179.47,2.0,2025-03-24 18:14:51.954403,Cartão,Loja 2
 804,Rafael,BCAA,Black Skull,158.87,1.0,2024-12-29 18:14:51.954411,Cartao,Loja 2
 805,Camila,Whey Protein,Probiótica,146.76,1.0,2025-07-30 18:14:51.954418,Não informado,Filial A
@@ -762,12 +762,12 @@ ID_Venda,Cliente,Produto,Marca,Preco,Quantidade,Data_Venda,Pagamento,Loja
 807,Mariana,Pré-Treino,Probiótica,181.73,2.0,2025-02-01 18:14:51.954433,Não informado,Não informado
 808,Camila,Creatina,Optimum Nutrition,119.97,2.0,32/13/2023,Não informado,Não informado
 809,Fernanda,Pré-Treino,Growth,237.23,2.0,2024-10-15 18:14:51.954449,Dinheiro,Não informado
-810,Lucas,Pré-Treino,Max Titanium,-174.75,2.0,2024-10-10 18:14:51.954456,Dinheiro,Não informado
+810,Lucas,Pré-Treino,Max Titanium,174.75,2.0,2024-10-10 18:14:51.954456,Dinheiro,Não informado
 811,Ana,Creatina,Midway,199.04,2.0,2024-10-02 18:14:51.954463,Dinheiro,Não informado
 812,Ana,Whey Protein,Atlhetica Nutrition,218.94,2.0,2025-06-09 18:14:51.954470,Não informado,Loja 2
 813,Rafael,Multivitamínico,Max Titanium,213.64,2.0,2024-11-09 18:14:51.954477,Pix,Loja 2
 814,Juliana,bcaa,Optimum Nutrition,122.97,2.0,2024-12-28 18:14:51.954485,Não informado,Loja 2
-815,Paulo,Multivitamínico,Growth,-181.57,1.0,2025-08-16 18:14:51.954493,Cartao,Loja 1
+815,Paulo,Multivitamínico,Growth,181.57,1.0,2025-08-16 18:14:51.954493,Cartao,Loja 1
 816,Rafael,Creatina,Atlhetica Nutrition,72.91,1.0,2024-11-03 18:14:51.954500,Dinheiro,Loja 2
 817,Rafael,Hipercalórico,Universal,212.36,2.0,2025-09-10 18:14:51.954507,Não informado,Loja 2
 818,Carlos,Omega 3,Growth,243.44,2.0,2025-04-11 18:14:51.954515,Pix,Loja 1
@@ -802,14 +802,14 @@ ID_Venda,Cliente,Produto,Marca,Preco,Quantidade,Data_Venda,Pagamento,Loja
 850,Bruna,Glutamina,Integralmedica,99.26,3.0,2025-02-15 18:14:51.955057,Dinheiro,Loja 1
 852,Gabriela,BCAA,Optimum Nutrition,131.6,2.0,2024-11-24 18:14:51.955071,Pix,Loja 1
 853,Camila,Multivitamínico,Max Titanium,198.73,2.0,2025-07-11 18:14:51.955079,Não informado,Loja 2
-854,Bruna,Barra Proteica,Optimum Nutrition,-72.78,2.0,32/13/2023,Pix,Filial A
-855,Rodrigo,Barra Proteica,Max Titanium,-113.56,1.0,2025-07-24 18:14:51.955094,Cartao,Loja 2
+854,Bruna,Barra Proteica,Optimum Nutrition,72.78,2.0,32/13/2023,Pix,Filial A
+855,Rodrigo,Barra Proteica,Max Titanium,113.56,1.0,2025-07-24 18:14:51.955094,Cartao,Loja 2
 856,Fernanda,Multivitamínico,Probiótica,61.06,2.0,32/13/2023,Cartão,Filial A
 857,Ana,Barra Proteica,Black Skull,109.52,2.0,2025-05-30 18:14:51.955109,Não informado,Loja 1
 858,Ana,Creatina,Integralmedica,112.71,1.0,2025-08-09 18:14:51.955117,Dinheiro,Loja 2
 859,Ana,Creatina,Integralmedica,160.03,2.0,2025-01-05 18:14:51.955124,Cartao,Loja 2
 860,Bruna,Whey Protein,Max Titanium,197.66,3.0,2024-11-02 18:14:51.955132,Cartao,Loja 2
-861,Ana,whey protein,Black Skull,-144.78,2.0,2025-05-15 18:14:51.955140,Cartão,Filial A
+861,Ana,whey protein,Black Skull,144.78,2.0,2025-05-15 18:14:51.955140,Cartão,Filial A
 863,Lucas,Multivitamínico,Atlhetica Nutrition,135.56,1.0,2024-10-12 18:14:51.955159,Não informado,Não informado
 864,Juliana,BCAA,Atlhetica Nutrition,215.84,2.0,2025-09-17 18:14:51.955167,Cartao,Loja 2
 865,Diego,Creatina,BodyAction,83.17,3.0,2024-10-23 18:14:51.955174,Cartão,Filial A
@@ -825,13 +825,13 @@ ID_Venda,Cliente,Produto,Marca,Preco,Quantidade,Data_Venda,Pagamento,Loja
 876,Diego,Barra Proteica,Midw@y,170.41,2.0,2024-11-26 18:14:51.955259,Pix,Filial A
 877,Fernanda,Albumina,Universal,169.54,1.0,2025-07-13 18:14:51.955279,Pix,Loja 2
 878,Lucas,BCAA,Atlhetica Nutrition,170.04,1.0,2024-11-11 18:14:51.955287,Pix,Não informado
-879,Rodrigo,Hipercalórico,Max Titanium,-131.16,2.0,2025-06-02 18:14:51.955294,Pix,Filial A
+879,Rodrigo,Hipercalórico,Max Titanium,131.16,2.0,2025-06-02 18:14:51.955294,Pix,Filial A
 880,Patrícia,Creatina,BodyAction,93.53,2.0,2024-11-27 18:14:51.955302,Pix,Loja 1
 881,Gabriela,Barra Proteica,Atlhetica Nutrition,175.93,2.0,2024-11-21 18:14:51.955309,Dinheiro,Loja 1
 882,Diego,Multivitamínico,Atlhetica Nutrition,130.09,2.0,2024-11-15 18:14:51.955317,Cartao,Não informado
 883,Ana,Multivitamínico,Probiótica,86.05,2.0,2025-05-14 18:14:51.955324,Não informado,Loja 2
 884,Juliana,Whey Protein,Integralmedica,52.88,2.0,2025-04-24 18:14:51.955331,Dinheiro,Filial A
-885,Juliana,Omega 3,Growth,-200.79,2.0,2025-03-03 18:14:51.955339,Cartão,Loja 1
+885,Juliana,Omega 3,Growth,200.79,2.0,2025-03-03 18:14:51.955339,Cartão,Loja 1
 886,Gabriela,Omega 3,Atlhetica Nutrition,165.19,2.0,2024-11-16 18:14:51.955347,Cartão,Loja 2
 887,Diego,Whey Protein,Integralmedica,176.69,2.0,2025-03-16 18:14:51.955353,Cartão,Loja 1
 888,Gabriela,Pré-Treino,Black Skull,57.05,2.0,2024-09-30 18:14:51.955361,Não informado,Não informado
@@ -873,10 +873,10 @@ ID_Venda,Cliente,Produto,Marca,Preco,Quantidade,Data_Venda,Pagamento,Loja
 926,Gabriela,Creatina,M@x Tit@nium,199.64,1.0,2025-09-21 18:14:51.955648,Não informado,Loja 2
 927,Mariana,Glutamina,Universal,75.19,2.0,2025-03-31 18:14:51.955657,Cartao,Loja 2
 928,Gabriela,Hipercalórico,Universal,104.2,1.0,32/13/2023,Não informado,Loja 2
-929,Mariana,Albumina,BodyAction,-79.15,2.0,2025-05-16 18:14:51.955672,Não informado,Não informado
+929,Mariana,Albumina,BodyAction,79.15,2.0,2025-05-16 18:14:51.955672,Não informado,Não informado
 930,Paulo,BCAA,Optimum Nutrition,109.05,1.0,2025-04-13 18:14:51.955679,Não informado,Loja 1
 931,Paulo,BCAA,Univers@l,55.74,3.0,2025-09-23 18:14:51.955686,Pix,Filial A
-932,Camila,Multivitamínico,Universal,-193.6,3.0,2025-02-18 18:14:51.955694,Pix,Loja 2
+932,Camila,Multivitamínico,Universal,193.6,3.0,2025-02-18 18:14:51.955694,Pix,Loja 2
 933,Ana,Creatina,Atlhetica Nutrition,148.43,2.0,2025-04-05 18:14:51.955702,Não informado,Loja 2
 934,Carlos,Pré-Treino,Universal,168.32,2.0,2024-12-19 18:14:51.955709,Pix,Não informado
 935,Rodrigo,Barra Proteica,Max Titanium,53.34,3.0,2025-01-06 18:14:51.955717,Pix,Loja 2
@@ -891,13 +891,13 @@ ID_Venda,Cliente,Produto,Marca,Preco,Quantidade,Data_Venda,Pagamento,Loja
 944,Camila,Whey Protein,Probiótica,217.01,1.0,2025-08-17 18:14:51.955782,Pix,Não informado
 945,Gabriela,BCAA,Integralmedica,92.99,2.0,2025-03-18 18:14:51.955789,Cartão,Filial A
 946,Bruna,Whey Protein,BodyAction,89.31,2.0,2025-04-12 18:14:51.955802,Cartao,Loja 2
-947,Rafael,Omega 3,Optimum Nutrition,-133.37,2.0,32/13/2023,Cartao,Não informado
+947,Rafael,Omega 3,Optimum Nutrition,133.37,2.0,32/13/2023,Cartao,Não informado
 948,Rodrigo,Glutamina,Universal,175.83,3.0,2024-11-14 18:14:51.955842,Cartão,Loja 2
 949,Paulo,Omega 3,Optimum Nutrition,150.26,1.0,2025-03-31 18:14:51.955850,Dinheiro,Loja 2
 950,Rodrigo,Whey Protein,Atlhetica Nutrition,86.48,3.0,2025-03-10 18:14:51.955858,Não informado,Filial A
 951,Patrícia,hipercalórico,Growth,206.26,1.0,2024-11-23 18:14:51.955866,Cartao,Não informado
 952,Rafael,Albumina,Black Skull,83.04,3.0,2024-11-16 18:14:51.955873,Não informado,Loja 2
-953,Fernanda,Albumina,Optimum Nutrition,-166.47,2.0,2025-04-16 18:14:51.955880,Não informado,Filial A
+953,Fernanda,Albumina,Optimum Nutrition,166.47,2.0,2025-04-16 18:14:51.955880,Não informado,Filial A
 954,Gabriela,Pré-Treino,Universal,221.96,2.0,2025-09-28 18:14:51.955887,Pix,Loja 1
 955,Diego,Hipercalórico,Black Skull,142.76,2.0,2025-09-05 18:14:51.955894,Pix,Filial A
 956,Diego,Multivitamínico,Midway,228.89,2.0,2025-07-03 18:14:51.955902,Pix,Não informado
@@ -920,9 +920,9 @@ ID_Venda,Cliente,Produto,Marca,Preco,Quantidade,Data_Venda,Pagamento,Loja
 973,Carlos,Glutamina,Growth,89.67,1.0,2025-08-04 18:14:51.956033,Dinheiro,Loja 2
 975,Fernanda,Pré-Treino,Midway,187.81,1.0,2025-01-17 18:14:51.956053,Pix,Não informado
 976,Fernanda,Whey Protein,Universal,215.42,3.0,2025-03-08 18:14:51.956060,Cartao,Não informado
-977,Patrícia,Creatina,Growth,-171.85,3.0,32/13/2023,Não informado,Não informado
+977,Patrícia,Creatina,Growth,171.85,3.0,32/13/2023,Não informado,Não informado
 978,Gabriela,Whey Protein,Max Titanium,74.68,1.0,2025-06-25 18:14:51.956075,Não informado,Loja 2
-980,Mariana,BCAA,Growth,-105.27,2.0,2025-06-20 18:14:51.956090,Pix,Loja 2
+980,Mariana,BCAA,Growth,105.27,2.0,2025-06-20 18:14:51.956090,Pix,Loja 2
 982,Lucas,Pré-Treino,M@x Tit@nium,59.42,2.0,2024-12-25 18:14:51.956104,Cartão,Filial A
 984,João,Whey Protein,Growth,232.02,2.0,2025-08-13 18:14:51.956118,Pix,Loja 2
 985,Juliana,Omega 3,Optimum Nutrition,140.71,2.0,32/13/2023,Pix,Loja 2
@@ -932,12 +932,12 @@ ID_Venda,Cliente,Produto,Marca,Preco,Quantidade,Data_Venda,Pagamento,Loja
 989,Rodrigo,Barra Proteica,Optimum Nutrition,146.82,3.0,2025-02-11 18:14:51.956154,Pix,Não informado
 990,Rafael,Multivitamínico,Optimum Nutrition,109.21,1.0,2025-06-17 18:14:51.956162,Não informado,Filial A
 991,Gabriela,Hipercalórico,Univers@l,195.78,2.0,2025-08-26 18:14:51.956170,Dinheiro,Não informado
-992,Juliana,Omega 3,Optimum Nutrition,-124.92,2.0,2025-07-18 18:14:51.956178,Cartao,Não informado
+992,Juliana,Omega 3,Optimum Nutrition,124.92,2.0,2025-07-18 18:14:51.956178,Cartao,Não informado
 993,Lucas,BCAA,Optimum Nutrition,137.56,2.0,2024-12-20 18:14:51.956186,Dinheiro,Loja 2
 994,Gabriela,Whey Protein,Integralmedica,238.33,2.0,2024-11-18 18:14:51.956193,Dinheiro,Filial A
 995,Patrícia,hipercalórico,Growth,246.98,1.0,2025-03-09 18:14:51.956201,Dinheiro,Loja 2
 996,Rafael,Multivitamínico,Integralmedica,98.49,2.0,2025-03-18 18:14:51.956207,Pix,Filial A
 997,Fernanda,Omega 3,Atlhetica Nutrition,200.69,3.0,2025-07-06 18:14:51.956215,Pix,Loja 2
-998,Fernanda,Whey Protein,Universal,-116.6,2.0,2024-12-22 18:14:51.956222,Cartao,Não informado
+998,Fernanda,Whey Protein,Universal,116.6,2.0,2024-12-22 18:14:51.956222,Cartao,Não informado
 999,Ana,bcaa,Integralmedica,146.11,2.0,2025-04-16 18:14:51.956229,Cartao,Loja 2
 1000,Lucas,Barra Proteica,Optimum Nutrition,227.11,1.0,2025-05-24 18:14:51.956237,Pix,Filial A
